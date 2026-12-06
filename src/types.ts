@@ -16,6 +16,9 @@ export interface Artifact {
 export interface VersionArtifacts {
   zip: Artifact;
   sourceTarball: Artifact | null;
+  installer: Artifact | null;
+  logZip: Artifact | null;
+  strlen8192Zip: Artifact | null;
 }
 
 export interface VersionEntry {

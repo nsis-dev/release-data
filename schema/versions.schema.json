@@ -68,18 +68,28 @@
         "artifacts": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["zip", "sourceTarball"],
+          "required": ["zip", "sourceTarball", "installer", "logZip", "strlen8192Zip"],
           "properties": {
             "zip": { "$ref": "#/definitions/artifact" },
-            "sourceTarball": {
-              "oneOf": [
-                { "$ref": "#/definitions/artifact" },
-                { "type": "null" }
-              ]
+            "sourceTarball": { "$ref": "#/definitions/optionalArtifact" },
+            "installer": { "$ref": "#/definitions/optionalArtifact" },
+            "logZip": {
+              "$ref": "#/definitions/optionalArtifact",
+              "description": "Special build with logging enabled (NSIS_CONFIG_LOG)."
+            },
+            "strlen8192Zip": {
+              "$ref": "#/definitions/optionalArtifact",
+              "description": "Special build with large strings (NSIS_MAX_STRLEN=8192)."
             }
           }
         }
       }
+    },
+    "optionalArtifact": {
+      "oneOf": [
+        { "$ref": "#/definitions/artifact" },
+        { "type": "null" }
+      ]
     },
     "artifact": {
       "type": "object",

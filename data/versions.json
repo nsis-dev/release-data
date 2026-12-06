@@ -1,6 +1,6 @@
 {
   "$schema": "https://nsis-dev.github.io/release-data/versions.schema.json",
-  "generatedAt": "2026-10-01T18:28:59.176Z",
+  "generatedAt": "2026-12-06T22:58:12.503Z",
   "source": "sourceforge.net/projects/nsis",
   "versions": {
     "2.08": {
@@ -28,6 +28,36 @@
             "sha1": "d54319747aea578dcd2120b5a4167d7d364bec18",
             "sha256": "7a9ce925df5a3b2bbcb85042e884d1e5268b10f39aa3e004ee87a1b03304dafe",
             "sha512": "b5c91e5056f07a606ae0b9c358e9b145c0b91d16da37d873b717ce55be0890793af05cb8bc3b1a2b36ea42384baa489bbc1b6108cc368428c7e11784b96eeed8"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.08/nsis-2.08.exe",
+          "filename": "nsis-2.08.exe",
+          "size": 1406942,
+          "hashes": {
+            "sha1": "eded5591431c9ba6708522f123f62ed9ddcfc88f",
+            "sha256": "a0e486476424d0c9a366a763f41c732c871a3598bc91a2268d844da3421dfa37",
+            "sha512": "f68c1b70d7765569bb375f7776273ece3a1aa3be92894433e85d9740fc9f90af6f363549a3cc54081f989196cb84dae081ad8d0b3b8ef81a5a4d72c8c8db4ac8"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.08/nsis-2.08-log.zip",
+          "filename": "nsis-2.08-log.zip",
+          "size": 298719,
+          "hashes": {
+            "sha1": "1dcc72bd704089b4920e526a4f0aed3256220e55",
+            "sha256": "86e0f47608130069429295a521c5d42561290d9ab3bb33b2076306fbd619334c",
+            "sha512": "77382477a4b8a60e535f22e10cda009ab8bacf9fa5c767fbf1a4dbdc3e7d9887f52bdc723d2632377c01c1fec9745fa6dc105f4013cf1cee811629f20304cb9b"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.08/nsis-2.08-strlen_8192.zip",
+          "filename": "nsis-2.08-strlen_8192.zip",
+          "size": 289078,
+          "hashes": {
+            "sha1": "6e6e06b24bae79acde3dc23f61b505683df594b7",
+            "sha256": "485aa5bb4e374b034b05b0b834a53a5b18423b3be56161528ff41c8229c58ef3",
+            "sha512": "c3b0f8a00cce99147907f60758b1675addbf98a9ca65c6f74158b51c59de47e3df0084711600774826f9c39d94c536de9dd3a6c9f3e73909d731481b4ef63f3a"
           }
         }
       }
@@ -58,6 +88,36 @@
             "sha256": "49a81c5ace05019a56ff9b75b27be08c806dd2c427c572a00b12742f7e03e252",
             "sha512": "3bf0472947dd0675db91cdba81afebd5ccf2edd3b279156b456ce37725b10e79310739cca153ea9fa8fffb1c557b3db4fb397c6b7c66bc93a3cdd5c3c4404269"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.09/nsis-2.09.exe",
+          "filename": "nsis-2.09.exe",
+          "size": 1410966,
+          "hashes": {
+            "sha1": "1dc35b2dbcd923044939c0cb662feb92e162ceab",
+            "sha256": "031b3c9df8d8875a1dba8eed93a0e7b723d160deae6f9c509e068f2b004a5507",
+            "sha512": "27931409b1ee1acb4610ee612a922c797a78daa0e20b7c8ec7a95aa8b18af8ed8db897a0a961fd1c5c11b3a30e4b7cf4f376727d63280d8fce644d9c0663ef75"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.09/nsis-2.09-log.zip",
+          "filename": "nsis-2.09-log.zip",
+          "size": 299124,
+          "hashes": {
+            "sha1": "56ba4ea8d7078fb05612f739b865a6a68996313f",
+            "sha256": "80646f4a04cc3d351bca32c8f1da7e75027e28d0e35e1cbaea4e3c5eeadd7c3b",
+            "sha512": "fa8a8562901fe14403e1854449b9cd8b0ebae4a21229bde169bf75c86629ecca05cbc6c0fefefb9167fa9a679f2f980a2bad926b0b07d0fc7c2ca8d11ca480e2"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.09/nsis-2.09-strlen_8192.zip",
+          "filename": "nsis-2.09-strlen_8192.zip",
+          "size": 289397,
+          "hashes": {
+            "sha1": "e396ad5d1469bd9af4bc3d3cb60de4ec2076e168",
+            "sha256": "3406610c77da282cb92aa554fcaf395fb4dfcaaf9a37f3e65b8368f889a12df3",
+            "sha512": "c4c77ae8013ee749c307e53060e8d36f613d77b9130f71f511e15f5931fa55d8d2acfef4dd755f93ca118741f888d4ef629d793f6c19c28206c2dd218002870c"
+          }
         }
       }
     },
@@ -86,6 +146,36 @@
             "sha1": "1a3c7f55fda402e382beaa52b36ae1e9bd20de1d",
             "sha256": "f7fe442659f3460c4c6dd8414637258f10f0ddd3daa831f34bbcbcf256728904",
             "sha512": "8717a3e38e718facc264bf654ef1f468199f5431510d9cb0c41ea374c53f9aed368011ab148ec8867a58053d58e540df7f8286a42dbb2ae3fcf689fe13b95aed"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.10/nsis-2.10.exe",
+          "filename": "nsis-2.10.exe",
+          "size": 1383525,
+          "hashes": {
+            "sha1": "8e52e53d94277132d896406fca2c82e49b679375",
+            "sha256": "334a5549113aab1b1c55a5bdcb750a3e84ea5ce66b27d423bc32118c97439050",
+            "sha512": "db8d9537f7bf7d2996bd92942b87a45348c6b5d68dd2727e237b4ad1319963c06d29ab3a11f19b9449589ee36ee1518c4a71d9537aea445800f6d1eef207c35d"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.10/nsis-2.10-log.zip",
+          "filename": "nsis-2.10-log.zip",
+          "size": 303515,
+          "hashes": {
+            "sha1": "2ba0b9addd115fc73eccd55cc30728af472a70e3",
+            "sha256": "73963655bff12a29cc9854326028ccfcec46f27457ba9abe07dfd1040bdc0fca",
+            "sha512": "d94df3de947727f8ce6da1f1706666a3d523608dfb127e3727b4ca771757e1b64d631b7ce3f35dfcb0d64d89934c60947bd0cc794e9955ddea26cd9bc124553c"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.10/nsis-2.10-strlen_8192.zip",
+          "filename": "nsis-2.10-strlen_8192.zip",
+          "size": 293901,
+          "hashes": {
+            "sha1": "17827eec1b7b8d878023cad89a55a1338b874cfb",
+            "sha256": "705f835ddc811234aeced1a6551d580390cb9137576e49f511bd244ccc26d856",
+            "sha512": "2ccbf9d375381612dce6f494bd3b8f06eb6277c280dbf7fe747cd318a028342a98a70735b52cafd7c2aef609e3bb9d8d9bca370f344408dae2e6c9e8ee6f86ff"
           }
         }
       }
@@ -116,6 +206,36 @@
             "sha256": "d45e59d1a990b1e06cded14afd48fe80e025d968c54ea70525a89d9601f2b500",
             "sha512": "1663ab90e74852d842eef2d4ecdce4ec2488a902fbfeb7d555fab00d3425838498dc34e3108db69fb44a0ef224e2fc22b7f11aeee867f152818dbe9f4220aebb"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.11/nsis-2.11.exe",
+          "filename": "nsis-2.11.exe",
+          "size": 1405464,
+          "hashes": {
+            "sha1": "e67f11adc3c916c6079dfa7679f859418e9011a0",
+            "sha256": "705bf8c6cf6c028e6e50d6c786b555054069481c92695067690ca99dd0ef3d0f",
+            "sha512": "9c71ef1023476bc8eca56f16d47c63c79aaa3e6c36ca481eec862c32544974f5c7c7491d2bbbaad6cebe17b7e33ebdc3e058a71509434529300b3aebbbe71197"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.11/nsis-2.11-log.zip",
+          "filename": "nsis-2.11-log.zip",
+          "size": 344346,
+          "hashes": {
+            "sha1": "3f9916be168db5d744685af7dfed7fd9c7fa573a",
+            "sha256": "39634f8042a53a1a1d2235900a3990a76bd4522962b34ede13784c67df483f9f",
+            "sha512": "f4bef1fa42e1798f24861a8b76a377532524dff09c27fe4efb6d0352018543999f2d59d58dae5815ed0607485c0c8bbc8685f09866aea2fa0a13ec8b931dde62"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.11/nsis-2.11-strlen_8192.zip",
+          "filename": "nsis-2.11-strlen_8192.zip",
+          "size": 334611,
+          "hashes": {
+            "sha1": "cff057cc602b2e09ee97fe40613c3558d67e8a42",
+            "sha256": "e84ee127e64f656ac292dcc9ea40417bc14607477250af16c481b940b8db24bf",
+            "sha512": "aa9c0f2791449ba59a5ae20a5a4ae5671a1529d6462f1ffd92c1f06f48d26d60cf4b11e6baa3c91b4a5554249cc8ada812c35818ba3afa8938d4c385d65d6b3f"
+          }
         }
       }
     },
@@ -144,6 +264,36 @@
             "sha1": "a458bdcbda37ecf29f0ddd8c10d36c1ed4acd763",
             "sha256": "906a5fea9f548c89ab46c39ae4c0dc9dc5bdcd9a0bc7ee9c87dae51d8eb62610",
             "sha512": "3ec8e61b6d61679c5ee05c0e94f8fba3134f27c56def507ac2ba5d88cb739ad89ce26fe87d29872cbe8d27ecf955211514ce61ecf4e0c0772264375032010698"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.12/nsis-2.12-setup.exe",
+          "filename": "nsis-2.12-setup.exe",
+          "size": 1414314,
+          "hashes": {
+            "sha1": "de313438e14123c55c4dff9639f38df16aa1144a",
+            "sha256": "a4392565648fde7bb411469bc72bcfb36122305f5c672dd377b95331c228a5a3",
+            "sha512": "07f7693794d9065388505bfc7f8881bafc94dd7aacddced1c493f5f35964b51d02d33c0f3cb532199bc6d1715fb91f05ae074f89f2c246d150605fa798a9ada2"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.12/nsis-2.12-log.zip",
+          "filename": "nsis-2.12-log.zip",
+          "size": 346230,
+          "hashes": {
+            "sha1": "580ccf702475aecd54838214eef544f7484d0c13",
+            "sha256": "d670940558d05619182ab525b2369e3acf2e38264bd871bb8735009ab3c00de1",
+            "sha512": "377985b8c2b8ea06a4d4dc414d7ccdfaaed842c27b71354b8c2a118400c403f11077868804ae850c7094c80d035e65a7d76bb6ae232b006743b8984161b44b95"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.12/nsis-2.12-strlen_8192.zip",
+          "filename": "nsis-2.12-strlen_8192.zip",
+          "size": 334801,
+          "hashes": {
+            "sha1": "1b7e650064c3a01d68d5ddbc39f07c3785dbae8d",
+            "sha256": "2f83194fd9a9b51fb5645702745b7e98bf57bc27a9ca07fd9bf50a9be69ee295",
+            "sha512": "c811e22b9cb18705d360c1c377a13cf36c350bfeb7c77d992ffca663558a04df3041904fed4a28aa1940c834b2b2c7da91ebc066d3754337136b26d742c632e5"
           }
         }
       }
@@ -174,6 +324,36 @@
             "sha256": "a34d58c3a290b76448bac63bed7820f6f2aac80eaf0077eea3008e0f65ac79aa",
             "sha512": "b179bb9a24ed8cf750aa81bc33b5620447a5e6b7eadf429c871f35a0cddface93239bdc38ca1936abd030d0e2f0adad9ea5a4d3570ce2544c41dbd1afeed9640"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.13/nsis-2.13-setup.exe",
+          "filename": "nsis-2.13-setup.exe",
+          "size": 1418171,
+          "hashes": {
+            "sha1": "4a2df0f195211b6129a384dfe89aa7b871cf8818",
+            "sha256": "e2d0b2cfdc81a1a328cdbd463648eed38fbfaa1be0c4f0510c4c5f681f5c15f2",
+            "sha512": "54c411708e7dcad3563a5d8aee8b8faa53d7df23313c4fe7af904ea60ac00877f1883d4f3a2344276510bd950dff8d9264c07db848804c61eca472aeb48e2a4c"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.13/nsis-2.13-log.zip",
+          "filename": "nsis-2.13-log.zip",
+          "size": 346916,
+          "hashes": {
+            "sha1": "148215d8f17e485da76a2fe8f816fc410f624f94",
+            "sha256": "58c96a5d8b2a82cdc2ba813c373dcdd111c7abf359dc6f6a5ac75a2864214f62",
+            "sha512": "f5dfe48880da41e0b08f3fd421058f5a9997b782069932e76e21247695061be72157d1270c4e3197bfe5a1a4e954d5775fbb83cf5eeeecdfcca459ed289815d1"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.13/nsis-2.13-strlen_8192.zip",
+          "filename": "nsis-2.13-strlen_8192.zip",
+          "size": 335463,
+          "hashes": {
+            "sha1": "478c6a5bc557f501ad25599b5cbdd8420bc80cd0",
+            "sha256": "0531a51d1dce07ede2f2d831efdeda4f1d0adc0d21efcb3a126d2be9f2e9d9ea",
+            "sha512": "4dc259a914b10e287633200290b75e3707a51ba6d6eac7940b6825263eb2670e3bef672bfb0e520e612b9bf3c1573815f909579eee35d360a59900ecfe8e4bfb"
+          }
         }
       }
     },
@@ -202,6 +382,36 @@
             "sha1": "55f0b4c1e6354a38fc0feb14adda400eaca42d30",
             "sha256": "9aaf85dbf02d8532995550e53ba41f537f6c354357f04a6e9048b143d5f7661f",
             "sha512": "9a537405093ae22d0c980d600f73343ceba71679e647e2a588fc6060e5f5f5ae6b937c2bff7faa036d451926307f6c8659e648fa474ee925d530d847fec8499e"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.14/nsis-2.14-setup.exe",
+          "filename": "nsis-2.14-setup.exe",
+          "size": 1419872,
+          "hashes": {
+            "sha1": "4aa89dfc2759d56c97c1762e33fdd469284c56bc",
+            "sha256": "d78b8829591dbc5f36369adbaa9c272b481fbed79b6abd563a95a81d5961ab61",
+            "sha512": "6f9007432e4e98d2d353ba5e66bc77e325140f17dd6aa16f03a76e255d17b0716ec97408cb39144b4f17d42d047b4ebe013c4286b0996c5cd30c00df636341f7"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.14/nsis-2.14-log.zip",
+          "filename": "nsis-2.14-log.zip",
+          "size": 346951,
+          "hashes": {
+            "sha1": "3290eaed69499d12f2d0bdfc2699dcc61b8e065f",
+            "sha256": "f9220217622f4fec4cae45c10d7a8a4a41ef1edee85d991c0d9d56b1de263e06",
+            "sha512": "c0179eb1ca1231401e5ea0b286910a377f6f2899f3e925c967133f5d06ab601905063b8a8e54751bb23b57a6830e256dc7870e670c00ed90dcf665c480ec5092"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.14/nsis-2.14-strlen_8192.zip",
+          "filename": "nsis-2.14-strlen_8192.zip",
+          "size": 335502,
+          "hashes": {
+            "sha1": "e82f89e9dec10b01182c0a9d8bfd1bf281cd2d56",
+            "sha256": "4fc989ad741467f743716b97c69c1848d857286a9aa0374cdf5b30573f5b4789",
+            "sha512": "50225e48fc7466373647b82ffe62146ed5f707ab1a10d1a5b558271235fd8eb08ff177a048c9963df08d8c2e1f80038e4764394644279f629fc3513b53c10024"
           }
         }
       }
@@ -232,6 +442,36 @@
             "sha256": "e3d9a82fc2ef400f80641980dd7aa6f7fd1e7ce00b121663f5bc099b344fc5c4",
             "sha512": "dcd50b4ac103db302579c7f0d0e6b5bc6487d5ca87b5d488ca405b51150ffe412f8a52ad2341a3e4f62feb0d89c83f9a4153374f61c6783d8be7a8338be14129"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.15/nsis-2.15-setup.exe",
+          "filename": "nsis-2.15-setup.exe",
+          "size": 1428005,
+          "hashes": {
+            "sha1": "78fd05c9d464a7caf197d2f2f4bf35c6dfe44737",
+            "sha256": "e55257cd45b21f32ce8ea7d2ffb5731073995c07fc3036be38da804ab0550907",
+            "sha512": "25126636ec3e8d320ef9cba6df331beaf39260aa4eda88dba0b624102c9953210ead619eeb5f5fe7cecd2d0b9dcb0792d7dab007a1e6204da7f36f98bb5d17c5"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.15/nsis-2.15-log.zip",
+          "filename": "nsis-2.15-log.zip",
+          "size": 347084,
+          "hashes": {
+            "sha1": "2ed3ad0d0b09d55e9ab42a6a8a7527c3f24fb180",
+            "sha256": "ac7bd8ed9eba01a5fe201b6286e7e965059bfb28b1dcc3ffe2f40c21974aaa92",
+            "sha512": "43e7dced69a083905e257c72de02b9902ec5a9ff99f17c04525fa8f8c591a9818d4a8ba088f1cae31f1060d7bd82f7692934581d90851d8fee9205177be7ab8d"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.15/nsis-2.15-strlen_8192.zip",
+          "filename": "nsis-2.15-strlen_8192.zip",
+          "size": 335451,
+          "hashes": {
+            "sha1": "b307cf36c54c07e5d9a8a0bb93506c49e2483b45",
+            "sha256": "2ce4ed1c96c9327599efde59e01d1482fe6451265cd8d93dd66572a14593ad19",
+            "sha512": "cf95dc6a3fbef3ab14e58c7533d43702429b02bc5119dd90d9807be34137af1288011db37ff514153ebed04b6ffd5deb0fe734c1a69cdd9dae834f3748f07044"
+          }
         }
       }
     },
@@ -260,6 +500,36 @@
             "sha1": "76ac16351f2a143048c25c9429651df53d1525d7",
             "sha256": "f0d381494f9e01bfed866945883f7af17ee47efdd73e6009974cf24dbfda58ab",
             "sha512": "a394268f0dcb091b79047276f1580d6846d8c69cb47c3b2347c757a79332b355a9831640f17e7f22c09ee6d7c9cbea06cd0afb645aa8b6265e404223081e2be3"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.16/nsis-2.16-setup.exe",
+          "filename": "nsis-2.16-setup.exe",
+          "size": 1435127,
+          "hashes": {
+            "sha1": "729970a27029c163192865c25b95dc2ea826cca0",
+            "sha256": "cc31dfcce212de9e3b0a5e7a99919000ddb77fda90dfbfb702c7f3f2b6f45d55",
+            "sha512": "bad82b8393aeb367e0d12a7452424f325150f98333ffe334d0a1ce949356ae485f6a905e1bdbafb509a8ba2e442775f2fa71e8002011b6154a7a2224d67732bf"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.16/nsis-2.16-log.zip",
+          "filename": "nsis-2.16-log.zip",
+          "size": 348875,
+          "hashes": {
+            "sha1": "a5a8644333cd84d13417d7a495a5ca1e46ef93c1",
+            "sha256": "70fc520ddeb9c105ab517295e03b6a8629ee33664ace260977a66f68fc2a7798",
+            "sha512": "f143be49f6a310e3d627cbaaa104647783fe27393a65d43c1628d167ddea06a3c8de020b2c54586cb836aeeffe631a075725d5d68dbfb094b8d83d1cfad48105"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.16/nsis-2.16-strlen_8192.zip",
+          "filename": "nsis-2.16-strlen_8192.zip",
+          "size": 337227,
+          "hashes": {
+            "sha1": "7fde06b17682d83a598f1cfbb1c7ff2c0ef58f73",
+            "sha256": "fe1cd2b84344438388a27e53d325cb787393adfbe42ee26081c2fa50338b9c8d",
+            "sha512": "e42536261178d863e67effd6206ad7c5f3b43623f1d0da3213384f7b77bc13eac1e7233969da0bcd1b88899dc95a6e9912afedde99679f418b7081af5543e649"
           }
         }
       }
@@ -290,6 +560,36 @@
             "sha256": "b5eb337b92892a31c4b88a6b7dd1a8546491900434a2ca10d4bfa668683338d4",
             "sha512": "af1d2f7f6e6a512adee706e4fc1e6d330fa6fd826cc59daae9f15a9bfc97774b5fcc651bd9bede5036e6949ac1495fbfa4c4a7d5bdba09c9056518380f191757"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.17/nsis-2.17-setup.exe",
+          "filename": "nsis-2.17-setup.exe",
+          "size": 1440273,
+          "hashes": {
+            "sha1": "e6833e95eb5bd998f431862a403a235faeb8e52a",
+            "sha256": "b7b3a7370523eef30da8fc8bafd88b6799c65c79555db7096f9bda82595b3753",
+            "sha512": "2bef7e937f9d9eeb50e109d278783138f86658c4e4cd3bd9fd543310220525522110ee1a8f77aa744bb677f4efeca5e648313758a7df7056e936dfb122aaaed6"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.17/nsis-2.17-log.zip",
+          "filename": "nsis-2.17-log.zip",
+          "size": 349067,
+          "hashes": {
+            "sha1": "1ea044f42765352f9342aa05e591f8756a6e2ee2",
+            "sha256": "912ced98a38d44cd005ab636ef7c44cb88e09ef53d9b55b0c95c39f809ff438a",
+            "sha512": "637a85c334ff5ac78120abf5b1b5b06cb55753d6c8047623f2bb5b6b5d6605b5e88e9c80796bd28612e16df967b17f6f2648aedab81c9dd1936b34cf63716af4"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.17/nsis-2.17-strlen_8192.zip",
+          "filename": "nsis-2.17-strlen_8192.zip",
+          "size": 337353,
+          "hashes": {
+            "sha1": "3450eed13c074509a4dde0443dc00f2b01de831a",
+            "sha256": "124720dce2963853b14d558dfc487d1093cc2242adf498d3f7f68208088eb72b",
+            "sha512": "6827dccb088582008277a558a4fb80223c2fda6119e3d94320ac1323f7d58df097a658cbaa4d9be9928174bf6e1a19d607c7dc62ffe0fa596b5f8df910a1b790"
+          }
         }
       }
     },
@@ -318,6 +618,36 @@
             "sha1": "d538b6fbed883841aa81efb0df5c777f2707e1a0",
             "sha256": "bbfc6c9b3c211a5144135db8b5ffc188998841ca4002486f13b6b31f4a01725e",
             "sha512": "22d247596e94b4b9dbdc9f8369aa6bb62937da2931851c21a911cfd0562c3f8e8f920c5edbb8b11d743b9f59824a09a445ff9fc46e8e1250562c34ea6d1727bf"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.18/nsis-2.18-setup.exe",
+          "filename": "nsis-2.18-setup.exe",
+          "size": 1443648,
+          "hashes": {
+            "sha1": "879ba83599b78ccc427e24156c63e09309d5acf6",
+            "sha256": "1e4a38246b465887fcd2b8d121d941dbd94c969e9e1794ff8afd78bbc8686e9e",
+            "sha512": "ba81eea1b84a8cbd6297893e9345bf887269e83f932aa10e1d042cfbbae25a88a468cd0af19e81a78726940288c93374b1c0c61a02b3388ab7da5161e51b62b1"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.18/nsis-2.18-log.zip",
+          "filename": "nsis-2.18-log.zip",
+          "size": 349052,
+          "hashes": {
+            "sha1": "8eb7f891ed373995a105b5cf8060f3746ce1a979",
+            "sha256": "59bc7bf4f62419d3016fce4316a4fb460d24219ad0fc9e9a7f8ffd99ba3b9af4",
+            "sha512": "e3eaf9ac21ec836d5e0f117028de4936f6c05b898b5db5e1de386f0a031e46827d85b05f24d9bcd0d4b046f879766a97d20d51a75f78e61e8f8b7079717723a9"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.18/nsis-2.18-strlen_8192.zip",
+          "filename": "nsis-2.18-strlen_8192.zip",
+          "size": 337365,
+          "hashes": {
+            "sha1": "2c7004fa954272304bb7d96a56411a3b6d332446",
+            "sha256": "1f01ae061e66ac074d89f7c97da230041f177b40b8e1a7e01bfa5e0f10b51157",
+            "sha512": "4cf058e2bb88e19d6251d4512ba0681cb83c4dbbe19d8716861d5d75a621360d20e305c55eaaa28b030a5d3fc7ffcea134555790cf3caa70d29d5796e28c21bb"
           }
         }
       }
@@ -348,6 +678,36 @@
             "sha256": "bceff1809c9345eaf3d881ba0d8aa68c1eb296cf2f80aff78ffddccc65f2575d",
             "sha512": "525e1ab45198bb591d8946185994a5f4c0b0b0f7bba410983c795f05c10491a50de3c57b59111f65cbd8321c6ea8af50d20454307c7dfa801df14ff6cb8b222b"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.19/nsis-2.19-setup.exe",
+          "filename": "nsis-2.19-setup.exe",
+          "size": 1445908,
+          "hashes": {
+            "sha1": "98d67dd9fbeb1ac7a461b53e34a5d8f0d0f184fb",
+            "sha256": "d6f0dc55b7840510963a5bf958c24da6b642a8bd5305da89fb5d06f52a0da19b",
+            "sha512": "7a5541ecedbf14a69814298569e3683ef1de0bb89dbe4fdf8f13581e617ad1a34e09e799c25c00dcf9e201d5010999958089540f298d4e2b652445678882df68"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.19/nsis-2.19-log.zip",
+          "filename": "nsis-2.19-log.zip",
+          "size": 349159,
+          "hashes": {
+            "sha1": "07552628b97f72fcb7595b89dc9226e1a0befd49",
+            "sha256": "9b768e630a72e7b826c3a81d4573198ff3561c7e282466abc628d3513b4650ef",
+            "sha512": "a8d6545c7bcd43cfb45cb9472127820312a4b287b8ccf0209a9f305d4358ef32a51338bdf370d42abaca82d650943b9e454edda73a714e4201c318a13a5eda09"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.19/nsis-2.19-strlen_8192.zip",
+          "filename": "nsis-2.19-strlen_8192.zip",
+          "size": 337491,
+          "hashes": {
+            "sha1": "f5fcdecf50f91ef4de460ad456a40d758e1f5d0f",
+            "sha256": "e67f5ca0dc3964e3f149f1cd05075b3b2771349fc8b7240f83c1506ed52ed12c",
+            "sha512": "3676de6894c28b5b43c98552db47a82e623562266201b30838e8c5cbad7c3a099ffe1792e01c53f46cfada01f1f6f8022f865779e556eb329802acfaa71ee584"
+          }
         }
       }
     },
@@ -376,6 +736,36 @@
             "sha1": "bce2d46047c81e3f478779215db16b0371948d7c",
             "sha256": "b50a6e497dbfe9900d72531a81e66c98e993755d62371b6fda62aef8bdd5a510",
             "sha512": "99eb3649b9cbd6673526202976aad784c766ac5a10bbbedf582b5f7f57ec064ed8e7150f02b84dfe6b3068b22f40f0db61a329606851ce7a9c911c8abd6aaa8f"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.20/nsis-2.20-setup.exe",
+          "filename": "nsis-2.20-setup.exe",
+          "size": 1448014,
+          "hashes": {
+            "sha1": "573f8ff89f6a4d016279a59f1aa4c8fada255d55",
+            "sha256": "ed9588099a9ae143dbf51dfadba6806cbf1902993668377ab3b489d3cbd3abd6",
+            "sha512": "eb2ed94680ed3dec7a7964631151d61020a4ab1dfb08852c24a0f0aae8edd0821e2750f5a880896cba1073dc81a9468276b9c298a1b1c12410b02f7b916a6135"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.20/nsis-2.20-log.zip",
+          "filename": "nsis-2.20-log.zip",
+          "size": 349191,
+          "hashes": {
+            "sha1": "956fd308250c3d23ba50c80d996941599c7fc5ce",
+            "sha256": "fc2b7c0857b171b4802a17a671d51e01710b845977941a60c6168a0eaa7b7c26",
+            "sha512": "dbfc0f8c794df3963db9a5550eca41b2f16e485f7607938d6ac51236a37c5081e5fb0f501be5b601dc2865536c34e715d83738f3e0f9e501253ceb264bba2d29"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.20/nsis-2.20-strlen_8192.zip",
+          "filename": "nsis-2.20-strlen_8192.zip",
+          "size": 337506,
+          "hashes": {
+            "sha1": "6f020cb10aef98ac536268fd0328613680726656",
+            "sha256": "32b57420d8d91fbe31895bb357e186b50cbb4859a7c961bfc762b607efd6a7f4",
+            "sha512": "2fb86033306c9887a25a28041776e7bc8e6dcc55d48effa1aa83500b077777ed9ac66f900e041726f4c97ba70ffcab99e9e34cab276923edd27618e3576cf23b"
           }
         }
       }
@@ -406,6 +796,36 @@
             "sha256": "db8a814c9ffa1723f797751fa145e45106421ad846c654db45cb30dabbfd76a3",
             "sha512": "54c14ff92df593d7fbe3a1e471691662e6d200510858aea6a04bc2a4a917f9d3c82ffe1e8ddf05ad85efb7ce8cfd99c53579092229898be2ff623ffacf241495"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.21/nsis-2.21-setup.exe",
+          "filename": "nsis-2.21-setup.exe",
+          "size": 1451641,
+          "hashes": {
+            "sha1": "3a34fb5cccc098d6013bde72f2023fe570dfa402",
+            "sha256": "25870b0eefa132dbf2bd1059e8bc74719fa1ccd220ab616656bb7b0b22015555",
+            "sha512": "ea754c1678b2904ebc13c3d627b7e848e0a798b44cedd9c2ba29fee060c108942532c94727710d323ddcf29e77da2e25095301d3be6981248e2cf0c30edaae67"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.21/nsis-2.21-log.zip",
+          "filename": "nsis-2.21-log.zip",
+          "size": 349693,
+          "hashes": {
+            "sha1": "11cccbf0f982161cbb65a53d29d13e9ecddaf003",
+            "sha256": "a60b2c315e0d89e3e478382e14ca206286ff547a6cd38b4801a6476f19a1e55f",
+            "sha512": "104f4d4cfe63f10fd120239aea8c78e7ec28c3d9eabf1018ae47c6161a0438bf213b4cd4a8ed946e42d9025dc38cadf2f7fdfae2acb8bab0bf2c19ae3701f95b"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.21/nsis-2.21-strlen_8192.zip",
+          "filename": "nsis-2.21-strlen_8192.zip",
+          "size": 337973,
+          "hashes": {
+            "sha1": "8a20f7ebd14886cdfffbdb090314a74ecabd3061",
+            "sha256": "908ffc8a50adf460a060689e3f28cd89d3f0e7ce0e34d49ed50b846eaadddb35",
+            "sha512": "90c9dbafe6461275e01f6c4fbcc7e94cdc7a65cefcaa9b872ace35a7e92b6319623bce80c0f47cc3d2922a51557210fcbea08f221a07fa66815bf1ab3ea181a7"
+          }
         }
       }
     },
@@ -434,6 +854,36 @@
             "sha1": "5ef9f6694fd29cf3d1f4148e78451fc8228892db",
             "sha256": "4df89ea7d3d5055b0a1ffedb79ad8e2bec04a58f5174da4c86f9ef5a6bc620dc",
             "sha512": "a475bf643f770347b8178c6d87f0a498220ca1c3531b66d854a33816f1fb5fb3766253259eeac801d901c9e204baab7a6220c909cfc1e65b1e7743013420af6c"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.22/nsis-2.22-setup.exe",
+          "filename": "nsis-2.22-setup.exe",
+          "size": 1471957,
+          "hashes": {
+            "sha1": "051012d3955a9e9a0fe9bfbfefd32f1796ae6434",
+            "sha256": "a121a5b0bfc3ec9918f0051f8df4690a0123976094d575aae007801ff5c7346c",
+            "sha512": "8b4669dc3aaf55b7ea523b4b53bc2067d4c9b74b93480878be339b729b36140b96cb8eb1c2f1f4b58398807d321beef6b203cbc6684503b1e9cc480286e95364"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.22/nsis-2.22-log.zip",
+          "filename": "nsis-2.22-log.zip",
+          "size": 349636,
+          "hashes": {
+            "sha1": "3fead3b07e2fcef6f6a91c8bccad1dfc0684e1e9",
+            "sha256": "71f62f5ebd5cb7b6383022fdd8a5fa310234c7abac31fb153d77c40298eec800",
+            "sha512": "b63b669cfc7d878b7d60ed0f623deea93199debcf64f8dfa41c92cb6201570b3bcfb1e648c283c00704daaedf265582c1edd4b986b7b9b977449c122423de773"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.22/nsis-2.22-strlen_8192.zip",
+          "filename": "nsis-2.22-strlen_8192.zip",
+          "size": 337973,
+          "hashes": {
+            "sha1": "42b4501b61168a3c17072879a3bb11db021131f4",
+            "sha256": "25af2f3247859f60e4074886ea6c3092960ac9309aa5f5713e07a202a95b72ea",
+            "sha512": "61b1b37da1c3f739ec859cecec0f861ddced993bd051b696c300ceea63c23ada7f28f88c05c6065a201e0d6d74df782c229bd6294d57ef04b58926a8c046cad2"
           }
         }
       }
@@ -464,6 +914,36 @@
             "sha256": "cf76014e34c54b5c3797ba36747f735cd2d95052a9e04960233d3233e6ad6bdf",
             "sha512": "c7caf864a8717ce0fe41b32367fea003d60f731dbc2e34f0b86d8767706416dd81fc52525aa76dd8f97747e3443dbb9b1aace6f29d039dc18d3e2afc3bf19bf3"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.23/nsis-2.23-setup.exe",
+          "filename": "nsis-2.23-setup.exe",
+          "size": 1474390,
+          "hashes": {
+            "sha1": "f5c18b692be140e1a9f07798f2defa84f979c429",
+            "sha256": "ae86b7f1b9c2d742c8a91e23309c3bc9e3b6b0a3dac00a88f613118c362a6c59",
+            "sha512": "65f065253be4a5541375472a2783cc94037085e090bc34019b79288fb1308944ec83eff81da85bf00d8c738fdfc8666c473612b83509c89a5c39e776a4ce2b97"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.23/nsis-2.23-log.zip",
+          "filename": "nsis-2.23-log.zip",
+          "size": 349537,
+          "hashes": {
+            "sha1": "03a7b713d270b237db5404fae54f099f90de95d2",
+            "sha256": "78aed40f0133a9c59b291c5fc6d8e49d7ce2760528b7ebb8718f5e70689f7d3a",
+            "sha512": "17dee413b9beb07d0cd70fcf4b231e75bf82059ec3dc9f6a53532c5f9dc1ac0d994a15d8c750fea92f4602f4229261f61df9e7be69b03c0f5427240df4090a96"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.23/nsis-2.23-strlen_8192.zip",
+          "filename": "nsis-2.23-strlen_8192.zip",
+          "size": 337940,
+          "hashes": {
+            "sha1": "a67c35d7e8f1e795b32b9e23892ac6a37948aa98",
+            "sha256": "bdea7cbfab60fce8f474545f4c80c01b1422560c15289edc5a1d966e3cbdc164",
+            "sha512": "5dc334a47141b391abb0dd9f361fc77b55e63094bf7ea1fb3e03a78be0d0eb69c53224ba0d636d440a90e897bf3d10a2eec426807d435df34a1c480d0417c7e1"
+          }
         }
       }
     },
@@ -492,6 +972,36 @@
             "sha1": "ec964bc7fcf00842febcf1d395a2a5bd7c1ad17c",
             "sha256": "46cafddcdb3a08fe60ff4976be568af17eb36b420547807acd295e09b42af040",
             "sha512": "a03966bc09a25499dc36ec1913b01d3b009c8cabcc9d5243ad9cb0abc5b69729dd679a3e09cdebea765f67af52f6486db33ec69ac45505cddf9f36024d7d6e09"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.24/nsis-2.24-setup.exe",
+          "filename": "nsis-2.24-setup.exe",
+          "size": 1480945,
+          "hashes": {
+            "sha1": "c51b144555b7901c6391238a5bbeff78a67f47ac",
+            "sha256": "a14de5f48f7846e34193c79d732ec98a1838438637586b2bd6f85acfe9ca26f8",
+            "sha512": "12b23862245f7e0752cd647755b52caf77c72d46049efad0db7bf54ca9882b0d80adfa0ff9fc6169f1dda8121b8f8445f7c38700ba71e2a3cfcda25a95ef9667"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.24/nsis-2.24-log.zip",
+          "filename": "nsis-2.24-log.zip",
+          "size": 350383,
+          "hashes": {
+            "sha1": "7fa9b740caf2014ebdb3a13b92492504f6e647e0",
+            "sha256": "a170296ebe3b40202626bbe0c0bab362c513c1a3c1f5f6518611ef24ab8d588e",
+            "sha512": "a08cc1019e492189ffdf6596658ac0ecdf88f6067e7b9a3d2e77ae15ea82d7cea0d2c1557fe30679808a5658280c1dbcbd9623ed22348ae758f8bafdce277510"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.24/nsis-2.24-strlen_8192.zip",
+          "filename": "nsis-2.24-strlen_8192.zip",
+          "size": 338902,
+          "hashes": {
+            "sha1": "6b14c40779e297cc76557386fd6a3cec6e812f51",
+            "sha256": "337e02381fe1cd4c24a238a70ecda48d340cb3497862f8a74b549a7230fbced3",
+            "sha512": "8f1ea457ddc212c1ed47a9cec41992c5bd6073dbef1622852a55d2ef9dd9c0cb69d4c2dcab4d750f39ca8e5a39b215b34d3e81b5f56f7cac3b347ca396fdf4a7"
           }
         }
       }
@@ -522,6 +1032,36 @@
             "sha256": "0089357c39b0733cc2f2719cfcdfa86fb75ce5c53ee60cdce6883ed6bd52222e",
             "sha512": "472144810f94de4335dd0b49916f7b7e6a5952887e8e91d14189e69f40e9fb1cf9a65df526b15124425dc7a7cf6dabdd9330034093e22c587d697592356eb483"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.25/nsis-2.25-setup.exe",
+          "filename": "nsis-2.25-setup.exe",
+          "size": 1501647,
+          "hashes": {
+            "sha1": "b64717fbb7ba19251d8a7e5c66ad36bddb5a9b3e",
+            "sha256": "ed90919c21352bea6770503826aeeb13d00c3487df3177e96a5706e27ef47cb7",
+            "sha512": "ad16dbad9b6d1d225adfafcb1a518ca7c9764c36ff3ea2957c954a4bcc8abd50e0c7120e086a5fdba478fc2b0f4559d52d75390c4c7cdb2fad7d5762cccd4e45"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.25/nsis-2.25-log.zip",
+          "filename": "nsis-2.25-log.zip",
+          "size": 350050,
+          "hashes": {
+            "sha1": "9db86e0ec948d6da72adbf99a685116c69b61908",
+            "sha256": "145267edd9dded588fd09b9e2624f2593bcae97494501fb4e515aff5dc2eb1d8",
+            "sha512": "724cad709d1d1b6dd1888c319adcc02dbfd36cc5b7c4b023984f585022fc05b40e000f82aaab93c7a850f435fb767455058cfc82eda39cd3dc6700b5c1975bd9"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.25/nsis-2.25-strlen_8192.zip",
+          "filename": "nsis-2.25-strlen_8192.zip",
+          "size": 338280,
+          "hashes": {
+            "sha1": "1b3f8b5a50b057c4ed50f63def19bc7964d066a5",
+            "sha256": "d372cc9e64d914eee62c2b8b32c1f133b088a7ccabbbc1e040c1d1f1f3164ec7",
+            "sha512": "47366f7285e3c376c4bc47e36783c4435f20d3e43c58aaffc74a6ce02862f501cf141475c1ebed5bb3f6b063fbf9147406112afad7a87242920d62cc15c4c4ff"
+          }
         }
       }
     },
@@ -550,6 +1090,36 @@
             "sha1": "94a2d65f3ae426a75689726e381e4da78ab535d6",
             "sha256": "93b89647f206829f4cb01dedd0b1a2b8e03036bce96b5a869415d3db917b58c6",
             "sha512": "9a65296c3e7cf7f8ddbe3106b416de6012084169a0f30f314c0e424411e0e94c138144f60690a496f5822a512760346fbe97ad11de3bf62781da36b401beeccb"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.26/nsis-2.26-setup.exe",
+          "filename": "nsis-2.26-setup.exe",
+          "size": 1514046,
+          "hashes": {
+            "sha1": "a00c12ae4bb3cc98ccb4293fe287b84b48e72742",
+            "sha256": "e7792e303e7df9ef08d73583f9de39a6fc78c5a1e8192c8c848542ddb5cc8804",
+            "sha512": "c7d9c908da8c032e0d642734caa767241b438c09ad136f8df459e4bec651f344456ae4f7cefdca1a8f84b8423b42bdd55c6fc93f084f75e1ebef7179c7d02d8a"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.26/nsis-2.26-log.zip",
+          "filename": "nsis-2.26-log.zip",
+          "size": 351395,
+          "hashes": {
+            "sha1": "0073a2ba779eafdc25951fcad17a48b9887704d0",
+            "sha256": "ae1113e57b7981967e85072145e326d4570638941f893c5e11baac477073d560",
+            "sha512": "23c920220c4aca6ce46e72cea80f320c0ddf277f348308528f9fd73e1426aeef6ded6bccb9ea911e40c4c911f1dc193a0873a143c967c4b33439a37710acd084"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.26/nsis-2.26-strlen_8192.zip",
+          "filename": "nsis-2.26-strlen_8192.zip",
+          "size": 339768,
+          "hashes": {
+            "sha1": "8d027d2d686dbcceb04a6bdd81031f62f1f33378",
+            "sha256": "0eac6a842148973168fc0f54ddafcc1af116917fff97628718b798ec7eb2aacb",
+            "sha512": "46e6d81c1821a450739b956890c47953e3f61bba9a2e9b2ce6135a70c9e0b6712ad31ad57a85318c36ae843f0cf5d79aa0049ae1479c8d69507cd2223b467756"
           }
         }
       }
@@ -580,6 +1150,36 @@
             "sha256": "22d1f981ba1da13c6c9fa722656668c6971f2efa858e81a16e4f9959ea54f5e8",
             "sha512": "a86d5f1a3726135e2fcbad63a94a2a7b3acdfbc5bb29527322c94157598abe28ee9c8400fe8f53c8363eb723048b7ea847a2f5b34dc2e819cb82ef434fcc9a38"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.27/nsis-2.27-setup.exe",
+          "filename": "nsis-2.27-setup.exe",
+          "size": 1516639,
+          "hashes": {
+            "sha1": "1bebfcec0673eb1ad220e0d93abcb26623c0bb29",
+            "sha256": "3785ccda69b282b4e1ce811d0aa689fa4b0b207cd4bf930f9f057ef8d4455885",
+            "sha512": "2c1b8da8b4e96a77ed179ddd6a16a8e378fca753fd62bb95774ba12f4b0506bc00e05aef71a1001b395fce1f3a8c4525c064edefe27e1062f45cd5e55e4da5c7"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.27/nsis-2.27-log.zip",
+          "filename": "nsis-2.27-log.zip",
+          "size": 351602,
+          "hashes": {
+            "sha1": "273301a6ca766720b33265d374cc2fa51c7b2f1a",
+            "sha256": "c335e0efe6a0b755ba70638f0585cff0ca599a79fcb10f584cabb55827a11360",
+            "sha512": "b012b81c05407357bb36caec5a97ccf391f111a6153a40c2e97cae3a4d3ee31458cabb669352d6f96a865724dc6b6772d17eacc439166136d5c104459d2d6613"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.27/nsis-2.27-strlen_8192.zip",
+          "filename": "nsis-2.27-strlen_8192.zip",
+          "size": 339982,
+          "hashes": {
+            "sha1": "fe467c70b8bf2ea4b8706a4d059b8795b82b0951",
+            "sha256": "67e1afcb36b2a94f6738b8a75b2682e0ed04842eafde58afca34e008e3609d8c",
+            "sha512": "a16bfe19aecfc6cbe6d56d27f547e7e5e6153ea1f00649c4f68626732eee699c43a8d12a1ce9eeabee1e95c998aee938a713098dc006c2dd9f3b9a0db548985c"
+          }
         }
       }
     },
@@ -608,6 +1208,36 @@
             "sha1": "e3e5fdcd610e089b70a6d05fbb46bab0b342078f",
             "sha256": "256fcfdc1392488d8e5ec8415e1e8dff35195b5d3967507dcbf93b30fa23bc02",
             "sha512": "777720d11f7e5dd29940d9f35084406784ea8ad8e43309c603cf00ab935c3d1fd2e5525cae0228447c6576bd4b94a3edf61456588234dc2367403dd4f8a5a00c"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.28/nsis-2.28-setup.exe",
+          "filename": "nsis-2.28-setup.exe",
+          "size": 1513941,
+          "hashes": {
+            "sha1": "7613eaadf52793e81dbfbb763fb876b3b7b9635c",
+            "sha256": "2fa8741cc92c7681395107d9bb58ce9d8d71047c1785553c29df5a3dab496f65",
+            "sha512": "1d882a31ac608f6b2860718e8fbdb9f2703c7ca7f94cd52238496f656b69a8262dc43eda2243748f7d529dd70b4f6e89e0da6dcabf1fd0d04366385c0cf5d97c"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.28/nsis-2.28-log.zip",
+          "filename": "nsis-2.28-log.zip",
+          "size": 351580,
+          "hashes": {
+            "sha1": "97b209092cbe18fc0e5ffb1cce346c255842efbb",
+            "sha256": "e32326e94cfaec001f8338d0a9897f1579397a60184d8204d3c172835247af6f",
+            "sha512": "1fd3d4996f257d40e12b1582e426ff34ea18dac0c739079ab4cc6b0b9576bb64870d418cfc6749a3641795bf5b510bab16894c27d30e08ba9bd84a9b5977cca6"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.28/nsis-2.28-strlen_8192.zip",
+          "filename": "nsis-2.28-strlen_8192.zip",
+          "size": 339978,
+          "hashes": {
+            "sha1": "bb487eb7f62f507eb160ae16b912ce36cce1503a",
+            "sha256": "c11b5086326993f4bbd2e8698b4d71e4702777de48af4aff34785e6debe864c1",
+            "sha512": "57db8929bbbb86872ca23aeee267f4231481f487fe883e8fc1b435d228e4d023c4204a5a2ce29c7336045538a1b9fbe5c3dfd0eeb780d821383cbc8b4111d8e1"
           }
         }
       }
@@ -638,6 +1268,36 @@
             "sha256": "b27c4db9b0ef064f1b9ae191fc209c84645560d5912ef3b9138392321c41d44d",
             "sha512": "622c9999e4ccbc4316e1a300e13d7c731efaa91962aa7716fa11ec1602d5a635d06986c95832ccc83dfdf682897685b75ea3d317882040b774ca4dc71f25cfbb"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.29/nsis-2.29-setup.exe",
+          "filename": "nsis-2.29-setup.exe",
+          "size": 1522778,
+          "hashes": {
+            "sha1": "7cd367dacdffcc04551fd15509680ce03dd1f6dc",
+            "sha256": "1e336425b3332e7d19c44ad6c96ead8901b86597f92454d245065c16eae4596c",
+            "sha512": "fae69ea1e4e536e78998e67b2dbadd935a82778f957997282d074ec3aa0ca0f5ebd9c884f4ffb00038aa207665208e40dda85e09ca64100d16e895154fe2b753"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.29/nsis-2.29-log.zip",
+          "filename": "nsis-2.29-log.zip",
+          "size": 351798,
+          "hashes": {
+            "sha1": "9e82bf730a7dc407b59ea4424ef0762949a8eae0",
+            "sha256": "97f769db3d328db5225fae49760e64141a7d4a134a49ca7abebf3d6be16f3e78",
+            "sha512": "d23338b29cadc58eaa32269901125d801f189e07cceb886c9d790be0f46c33e4d605b85a9c2a3df6d5b18847945fd256b276954c27a816849bce39b1606aa4e2"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.29/nsis-2.29-strlen_8192.zip",
+          "filename": "nsis-2.29-strlen_8192.zip",
+          "size": 340315,
+          "hashes": {
+            "sha1": "b48d44d3ca178ceb33cfea90fa4c506a543e91d7",
+            "sha256": "f476b00921d017116dde78f49a1900ea4ebf25c896a0e1956e55093bd93249fc",
+            "sha512": "5f68d013fc227579ff44e01c666c365d9b5f124021349bfe1c74b061e31ab2ae23bda903cd8f3f92b9611af0b6e8291332e0903ce5d2fe59219fa7e5e1a39b23"
+          }
         }
       }
     },
@@ -666,6 +1326,36 @@
             "sha1": "3ee0f62182b5ed81dfc695081a1f88447e5df517",
             "sha256": "9a225817f1ffc01e9a470d3bb49ee5c1ef1471e0142f888e1d3cdb051f9a142d",
             "sha512": "600b45a176ee54ce98c2981978147acec2c391f71b3c85b593f0c4b4d829719d44569fa05ec02d7dbcaf578767092d7c301d5ff30f4818fbd748913515529f19"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.30/nsis-2.30-setup.exe",
+          "filename": "nsis-2.30-setup.exe",
+          "size": 1541134,
+          "hashes": {
+            "sha1": "dc8440bd1dc654bd240fe5cfc5451f1e33a5b249",
+            "sha256": "1a2561615d67f6d0dceae18cfc606be3f3ebb5c52103d529672c4fc6383218cc",
+            "sha512": "16c375e2d1f6b2cad16ce970327cdccc1629d450640bf2b5277234539f3a11019a6568c9f1818eef9e5a54bd2e14ffe17d395d0a82d99783d171a2d7bf08e034"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.30/nsis-2.30-log.zip",
+          "filename": "nsis-2.30-log.zip",
+          "size": 352512,
+          "hashes": {
+            "sha1": "e1d30e7267437061a28a95f9749b7955d4944bf7",
+            "sha256": "17e7223c23f3f311cc744775ddc013f859555bb0c9719ad448b1f33777bef827",
+            "sha512": "4126d8a39e7c5c516c4293bea4eef3ab0966002445146a1c41e3e71ff378987b62104009ed174dc248b81f8ca67366434019cd1e9d414ad7b572ec39557b1605"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.30/nsis-2.30-strlen_8192.zip",
+          "filename": "nsis-2.30-strlen_8192.zip",
+          "size": 340646,
+          "hashes": {
+            "sha1": "e519474b4afb5ceafd5769535b78e9993d6199cd",
+            "sha256": "d5806709f81b72a4efd07a409182043889eee59219b2c69db8e63346f1d3373f",
+            "sha512": "0babb5ebd7af995b2af1ae3323469b64ff48e8520acf2824eec779003e06c7bbc28f2b589aff4d972cd5980e9f1765d1fc5c46b377e20e2b4af774bb300e2d76"
           }
         }
       }
@@ -696,6 +1386,36 @@
             "sha256": "ebe74f550f62a33c5ddc574d689b6f1ed76f1ab7189623ce1f4b33d2b74190a9",
             "sha512": "017aa834d5188993a2f0d5737fa73b33e9580acc92810d69188c725fe037516fb3b55dca4f8b0ca7b7580493c65f7fb6048b5a1c40ded60e523f3bb9d30cc38b"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.31/nsis-2.31-setup.exe",
+          "filename": "nsis-2.31-setup.exe",
+          "size": 1542040,
+          "hashes": {
+            "sha1": "2175c358de622829b2823b880dccd3c537c20bfd",
+            "sha256": "3221914d8b1a0f78b4f2e1303815513f19ab7b183fcd1f06be816d2893f37782",
+            "sha512": "cc69720ea9c344841daefbf98cb42107b76bf89c7a53235da8ce08afa0a4e401c368349f297efaadf1a0370430856d197030a792225400cf59cd14ddf51a0c5f"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.31/nsis-2.31-log.zip",
+          "filename": "nsis-2.31-log.zip",
+          "size": 352456,
+          "hashes": {
+            "sha1": "0ec2e9d8d56ca6936e30f95f01ea2f4f4c38ea01",
+            "sha256": "e547d39a68b440043c9e0396cfb58dc99fe9966dd2254e745b72f96dbba0a557",
+            "sha512": "8ba0b12a043fcaabc2e7a8283b1edd17ac174441c861a98523e47fe0842fb37cf8342d9a0cf2ff7d936bbae7385d3e86c30c621d937ca08a36af977adf24f418"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.31/nsis-2.31-strlen_8192.zip",
+          "filename": "nsis-2.31-strlen_8192.zip",
+          "size": 340642,
+          "hashes": {
+            "sha1": "bdd5170f97d8bab6ff7e167601afe1e82a2a99a2",
+            "sha256": "ec4481039b6c9a93621eec6862597ca614b6cee0006bd044f8517388f6c82e37",
+            "sha512": "03d67ad7f0f27f70d8d23e4a0b24fcc6eaff9855c8309ccd48ff943e92d32e3e451a226275a1a3c59dc969821e3f90db13f8d63c5ce42b8af9e199f663b32530"
+          }
         }
       }
     },
@@ -724,6 +1444,36 @@
             "sha1": "528d0926670a4ac4b15960c43ee73bf0eaeb0b57",
             "sha256": "0a3ee7afe74ac274259d28def97bf51a600f5b529e2d71b683a0988188a012df",
             "sha512": "0231a4784fed6a22f552c4391a09dea226c43d7a567b94586e129f2bfd4e54b86644314127bb5612b8723da46732382c4ff81344b2cca9c228a1752e317a6f7b"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.32/nsis-2.32-setup.exe",
+          "filename": "nsis-2.32-setup.exe",
+          "size": 1546473,
+          "hashes": {
+            "sha1": "04ca19122742c1981d283eecdcb95f429a7d6f8e",
+            "sha256": "995f74eefa22d8adb8c8d97ac229ba6d82b292d608886de76d6b3ee07d43145f",
+            "sha512": "1a96a3134db9da395cbc50e1843f8565232ddb78dcfbf1bff0f7c35296d85798151b65f505b0f4882d4802f802b0881d3faef3d68fe67898babf6fb48e4429cc"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.32/nsis-2.32-log.zip",
+          "filename": "nsis-2.32-log.zip",
+          "size": 358145,
+          "hashes": {
+            "sha1": "fa88a110d563abcef3b5f5fcf309f11ca593ebe9",
+            "sha256": "b852966bde225176964ee763cb90316b37c728d0db8e1e5309ee3e672cf1961d",
+            "sha512": "d19c133e69f626241adaea4fc44eae49938269f271e6b8b5a1acddf9ca4879ad0ee6d73fe5f463dd86ead1226ae3421627f69539022c2731c1ade4f47fde4264"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.32/nsis-2.32-strlen_8192.zip",
+          "filename": "nsis-2.32-strlen_8192.zip",
+          "size": 346158,
+          "hashes": {
+            "sha1": "b7785b71fe9695a3ba2d6b029830deb43f57c582",
+            "sha256": "41883967e169f10fc276568319f408ecaed73ad0df87829f3fa72b679add529e",
+            "sha512": "53011dbe41bd76404fc228878203bac5331bf91b0e09fefad031a1b88cda01c1017073ec9eab0d8429c52f2be5ee5b7594bcfacc1f21ff8b028b054e87d43fd1"
           }
         }
       }
@@ -754,6 +1504,36 @@
             "sha256": "18f6023e2b43c3402b306b81f615baf687ba2b710be1838c4d99732ff37ae32e",
             "sha512": "2bee840462dd1a9972b4b179faef543daf5af24e976f7c474f81af07c0a81ddf3bab0f216e1773f4b4dd2cedfd8fbd5995e230216be8a683f68e5302d7045b7d"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.33/nsis-2.33-setup.exe",
+          "filename": "nsis-2.33-setup.exe",
+          "size": 1551173,
+          "hashes": {
+            "sha1": "780701d247c7b92a26da0ef8950b81e5628b53a2",
+            "sha256": "ac7ddcfa16ec4f0ff9800042d3579ecdc01f86e904fd9a9012b261326e31f48e",
+            "sha512": "08a9ac180d5e168264db6502ba6043d3a9d011c7916f75a0e888dd1a7ea34ba655f1e1b6583fec774a38870b834f729ed6db59d288e6c53d99ad63c2e98267c0"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.33/nsis-2.33-log.zip",
+          "filename": "nsis-2.33-log.zip",
+          "size": 358146,
+          "hashes": {
+            "sha1": "29c30f517299ae02d2e0863043b6955be1a8df22",
+            "sha256": "7b07c0db0565ed324ca16a0d93bcf13002a127e49955056f7945a94de8e720c5",
+            "sha512": "7c024deb23c8a581b1f090774cc90a453c375ff2fc99a68d95d6277a96ca84a5bc0705a65466b18a7f59823b9f3ff32ff732be7410287e47e0d69daaae4208ff"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.33/nsis-2.33-strlen_8192.zip",
+          "filename": "nsis-2.33-strlen_8192.zip",
+          "size": 346161,
+          "hashes": {
+            "sha1": "0a96467506e4a3c22e2fe6af045a16ce7a201a87",
+            "sha256": "996e58278f542c4657d2b26d80598652fb8554e8c4225de83cce26b280df3b32",
+            "sha512": "90917a16a1c0aa4efbfecdf0a455c531dc266f8be6416a052753c8c7965468cbfb7d607586a381df8c9829ebb4d6a33733dec428cb0246b87ccb08d477a7eb24"
+          }
         }
       }
     },
@@ -782,6 +1562,36 @@
             "sha1": "62cf6bbf4e86b201d5a2a947d308a1428d8f510b",
             "sha256": "95de9f479311532a0e5e933c67fa6c32eb63a4aae4b486aea9c7be49f8295d60",
             "sha512": "398ab5e280ef0ecca497e0cf6238fbab004a6a4a6f5f457b58627395e4dd6effe758fbdd99729b591bfabb70387b24615aac771be9a45fdd33339e2cbdec7ad3"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.34/nsis-2.34-setup.exe",
+          "filename": "nsis-2.34-setup.exe",
+          "size": 1552970,
+          "hashes": {
+            "sha1": "7c806672d23422200917837105a1c887bb5fe8a6",
+            "sha256": "0790db6b944d8e7aa0336fc3a010433e05edf9074bdb5dde14d55fe05c002912",
+            "sha512": "113ac156a081ada162386817d4363a8c0774f97def4cc9f0df9ceb55f6490f790fbbbccef6e6c9f13931f339ab7c50bd2cea2c1133a0fab997491e82962a8d61"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.34/nsis-2.34-log.zip",
+          "filename": "nsis-2.34-log.zip",
+          "size": 358411,
+          "hashes": {
+            "sha1": "387b539fc8b9ffc2a20f973a74e76bf0e6e009f4",
+            "sha256": "80aa601414e94ea1a519bb1b21493241aca76c606274a22b2d4bc18272da083c",
+            "sha512": "6ef3ff8d4ad5d2a2488dbebec92b4ac9333e1f4f3f6aa116f6ee475f755593938f4910128482e2ae7cf80453e9844c610170b74a3b31836ef2514730941b04fa"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.34/nsis-2.34-strlen_8192.zip",
+          "filename": "nsis-2.34-strlen_8192.zip",
+          "size": 346474,
+          "hashes": {
+            "sha1": "885a1cd16ef9cbc0964af61586aac04d346d38ae",
+            "sha256": "c1471e3bb44aea6ebde76a7365110f3e6437c39635c490ecfc6b08b9c43592eb",
+            "sha512": "6aaeb8a7e17e2b3279456eeefce95b52cc3b3044f47b5bfa8d1ef7425612384cc5eae8b431e642c44be05336f8e237cbafa1265c5fe745342008c0daf669abd8"
           }
         }
       }
@@ -812,6 +1622,36 @@
             "sha256": "9313fd7c00ae5c795216253003d62879b46c750fab90c0a22479130a6db4c736",
             "sha512": "f9d01ba2c49637e596699264d2457d5e88d2f6bfb42e7210262bc1a015dd0f2846817a33f224c5c73b822d113a70865a21b6e795224a7ea20605b4fd2cab19c2"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.35/nsis-2.35-setup.exe",
+          "filename": "nsis-2.35-setup.exe",
+          "size": 1554209,
+          "hashes": {
+            "sha1": "bfef846d354df0017cc7dedaf6babaa06d722086",
+            "sha256": "93ec85f32886cb240661b1cfffe36f020bf891693157bb27133365f5ad5d4960",
+            "sha512": "bff7f3a538c8285b44d8d9cf1de9beeb90d9093d13380c5366d7d591915e62217c294ab61b2447bdcb3f52f27c4071d80fbfa79259cffd331cbbdd9c84684343"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.35/nsis-2.35-log.zip",
+          "filename": "nsis-2.35-log.zip",
+          "size": 358183,
+          "hashes": {
+            "sha1": "6c70c6e90938a69e16e5b13f6c546297d8eae65c",
+            "sha256": "a7d02e9d6ff595420baaaa54ee0d7c68248eb1bf44b7e7befbcce7db3b9f34de",
+            "sha512": "84663fa05480b094dfb05fbb097d11d63353cbcf7bfaf9231acd5ad1755516f24ad9dc4807d908f56383fc5bbbc2ccd478afd674973607e2ac3cc85f2ec40242"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.35/nsis-2.35-strlen_8192.zip",
+          "filename": "nsis-2.35-strlen_8192.zip",
+          "size": 346210,
+          "hashes": {
+            "sha1": "b361bc80a246177069f213f92882a3e7e015d32b",
+            "sha256": "6e789a0667d47a575e7abf6bd2446066d8050a7e5e8e5c853a26fbc6ad8948e1",
+            "sha512": "b778cbde94a1048fc51a49eebf8d98463a01a84684f5248774e6723b8601984c4645fc6cd431002e07c06928df5e4b93057d9fcd5edd1e0c173eb7587a53395c"
+          }
         }
       }
     },
@@ -840,6 +1680,36 @@
             "sha1": "adc93f971c9ab2be5385506d0e67b416e10c49e3",
             "sha256": "24e6ce80cd2b03807fec55da27d507992ad6c56fd9ca217e1b62a8b86087d4c5",
             "sha512": "1c4df3bcf64029e0451d6fd3edc444f3bdbb655aa2e87701d1c373acbe6f26bd0146b2c43b1addf2b4b3b4e8dd725a91947daf2a04fa5e0ebdb62f21e8b419b5"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.36/nsis-2.36-setup.exe",
+          "filename": "nsis-2.36-setup.exe",
+          "size": 1559393,
+          "hashes": {
+            "sha1": "86ee409377b1b8c8cf0ce0878a18c6bc3ea9cb6a",
+            "sha256": "c484022895e4bdd6d906d934dba020768a0549a09dfcf3268a153a17e017792a",
+            "sha512": "5b7ef1e17063bb918026487c00feec11e87d9e479e237093541cb0e0ae88ba79a8ac5fc426c6cfd3c084e7d9f1ad4db6ce666a164261b76d4be0b25c1138ea78"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.36/nsis-2.36-log.zip",
+          "filename": "nsis-2.36-log.zip",
+          "size": 358326,
+          "hashes": {
+            "sha1": "160e33fffff2ad8d2ae58d0c3e2a0f97605208c0",
+            "sha256": "83d9692e6d22bc2560fa6a71c918047c04ccfda7016eb0d592de095520af8eeb",
+            "sha512": "dd7242961dc79572c6addafe08aa933e3543a30a842f58eacff477fb95bcec841ffe5b265d932c9083d0817e831ea74b907a215edc0b1b98c1868fdb1a3f4813"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.36/nsis-2.36-strlen_8192.zip",
+          "filename": "nsis-2.36-strlen_8192.zip",
+          "size": 346360,
+          "hashes": {
+            "sha1": "881baadf53eae8be7c43419a93bf0a0818971d03",
+            "sha256": "4a94fd5000ffec97e471715cf607f8027cb3f252c937cb96f12a7862813d188c",
+            "sha512": "eb14dde08c949edd5920bffc0b47576bc8a42faf10c9b6aece75ded5e385aaabc0093689a009850385d8003c0db1bb5361576414abf886b90c1fc6c0d55ed814"
           }
         }
       }
@@ -870,6 +1740,36 @@
             "sha256": "7d1238d543d304c2a74b0ff62e4178b895af161c6dcb7e3df9932379662ab6ed",
             "sha512": "b21457052a43d95ca60401002a9dc8f194d4c03419e6d70e315ffe95c1ae8455859e8977499825db6c227a7e0c4652909064b1ee3ef828fac99752d5765bdd43"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.37/nsis-2.37-setup.exe",
+          "filename": "nsis-2.37-setup.exe",
+          "size": 1564036,
+          "hashes": {
+            "sha1": "913d265026efb97f786b663940045a24a71b503e",
+            "sha256": "b5c385d6588a848bbd756dbf3e85ce10866877df168003c101d437413fd84bc4",
+            "sha512": "947d8c8c5a241b1ab9b78688521962287e579d7a7a057aff7f63b5b9b8997944289d6dfb0d5fb87beacdac2dc825021ed3cbd99526bc6f5fa5994cfde2eafac7"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.37/nsis-2.37-log.zip",
+          "filename": "nsis-2.37-log.zip",
+          "size": 359837,
+          "hashes": {
+            "sha1": "b3b4fa2e356dcbeeac5e275c2186c5ae25c3a2c7",
+            "sha256": "5981483b19ca87666b2da227e845ce1c87fc5bc8ffa68c488c82656652234084",
+            "sha512": "9109695cf4d8bfe6354edfb750dbd930b5ef25c6e0486843b789c2af336afc6d2eb8fca332aeda0d48f7f216aaf00b3bcd4bf91561e58b9903476cd450a4bd0e"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.37/nsis-2.37-strlen_8192.zip",
+          "filename": "nsis-2.37-strlen_8192.zip",
+          "size": 347925,
+          "hashes": {
+            "sha1": "ab3be82f0e5b9cf005556eb47ed480f60500cd4d",
+            "sha256": "4c897b4f25642582227d21779d3456790d97a4da9511e2fee8f5814a31c6a305",
+            "sha512": "f9f178b999f579f396a7a9beedac2b051bf93e1486a4bb4d7440162f7228e9a19f1dbcf4132dce6318e53b45a7e9a905d694bef17354e3afc022f40ecbf898b5"
+          }
         }
       }
     },
@@ -898,6 +1798,36 @@
             "sha1": "dddec46d7ba6ccca94efa4db3650f03560e6c5a5",
             "sha256": "1493ea75ebacfd92066b8fb8f495d9c422a642953b92d08108bf9da8a5c047f3",
             "sha512": "fbf1ff7d6d99ca590370b8199413d256bae985c74adede79ab2e8fd5a4999759059519b8b6f2c71885e3c56834fe396722e7495c517822032e69e51b49c8b209"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.38/nsis-2.38-setup.exe",
+          "filename": "nsis-2.38-setup.exe",
+          "size": 1565188,
+          "hashes": {
+            "sha1": "3f04c54d461adc8bd8d18a94737c71dc30414796",
+            "sha256": "72588eebbaa40df4af89016336c18425347e66d44a38e965239d620f987e5804",
+            "sha512": "3084b7127b94543ecad12f12a155548cf7fcd87be22bf6ad7dbb8a38cc75f7ce8ed4c629dbd59e2bd726abef00e2ee724d184fcf7d81c3763ca0f7d06e2f0877"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.38/nsis-2.38-log.zip",
+          "filename": "nsis-2.38-log.zip",
+          "size": 360019,
+          "hashes": {
+            "sha1": "a23776bff46af4c08d0eeb8c5d9b38913a81dc46",
+            "sha256": "09c8b4164f93fda1f91ffaec98e89b169b2f03e0e171ff6f46ad753bf51d90fa",
+            "sha512": "a9855a0f0948a7a6fb230e4733d297837e3e2bc80e62656419dc249395ef9d2799d85aea1fd0fa312846e8761e7ffe7981f937fbe3b60a93478988d9df6358cc"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.38/nsis-2.38-strlen_8192.zip",
+          "filename": "nsis-2.38-strlen_8192.zip",
+          "size": 348160,
+          "hashes": {
+            "sha1": "f1a6606841370044dc6744b9e9e9ea5764e6ab8c",
+            "sha256": "61c2e9584dd67ea4e43cc68818728fdc4c152c9ded8a4cf9feed3ddbe1469b27",
+            "sha512": "b138735766ecca74c9425e38484684c7d5500557a174262940b14ebf17e0cc091216126db573a867b9edc54bd9c5993a4e0c74bd7c4e8b8f180cede918648c80"
           }
         }
       }
@@ -928,6 +1858,36 @@
             "sha256": "d0d69e8781c7eb16f4fd1195e4650c4aeff70e8138f2536d9fe0d8635a61c096",
             "sha512": "75320dfb2cc12d65b79ffc380c2a01078d5aab3827648edf7a5cf549fefdef089592e0a4bfed665458d8c30b497aefcc9591332225877ed03f163e40fa939918"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.39/nsis-2.39-setup.exe",
+          "filename": "nsis-2.39-setup.exe",
+          "size": 1570956,
+          "hashes": {
+            "sha1": "4b3cfb3d19672b8fdb5b2b0d0902091a0a803e69",
+            "sha256": "c776d88b7da0076e04f2f121a587c9b8fe8e7aa6ea7e2fd063d2492dfe494288",
+            "sha512": "33ee8d318acde2dd448cd6c53685add35973c76ef5df38d37b6a48d57457b834c2e292fd43d31ee2dd2f29e12ac41436a00a831c801d7fa8043adb1bf5f5fb1e"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.39/nsis-2.39-log.zip",
+          "filename": "nsis-2.39-log.zip",
+          "size": 361500,
+          "hashes": {
+            "sha1": "7c5a9c0a1d0ed3791ffa5640a11f73634ce8dc3e",
+            "sha256": "dd104003739444552d3fb130a371dacd62592124b17230bd68031c24346a7f9d",
+            "sha512": "3df67cb232529f17c7e681f6f7eb1459f67b14221958bc16dd72a317aa77daa792931439493f3f036164d7f90916a8ed7ebcf64156d11127ba1875f7fd18f309"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.39/nsis-2.39-strlen_8192.zip",
+          "filename": "nsis-2.39-strlen_8192.zip",
+          "size": 349705,
+          "hashes": {
+            "sha1": "2d6124d38df76dcb80cd8028445e1d0e006b208f",
+            "sha256": "6f0b8ade2619aab2edd4006ec87c5e1c63dbecab48cdebc9f34ee1a034d9fe13",
+            "sha512": "633cb3ed61418dc932fff0b3d4d56d43d927eb533dd845bcce1f85e73615aab64b7b29c92abcbb2c6757f3429aa823b0d235a32d1662d0c1ff4d2c5d37fa1a48"
+          }
         }
       }
     },
@@ -956,6 +1916,36 @@
             "sha1": "23ebc2992ac9882cbdfc4370432c917373d2576f",
             "sha256": "08bd499eb4cc0af18531f3ff2196f7b1f33de43d4cd5e2e859190103251752b3",
             "sha512": "b21b422c21fb3e589db797791c448db5a71412519bffe5d0bd3a84e8fd0a3d2a202cdb1d340dadfd0d64733314a306bc9cc3e27c5c832e6cb1995fbfc32f79a4"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.40/nsis-2.40-setup.exe",
+          "filename": "nsis-2.40-setup.exe",
+          "size": 1572027,
+          "hashes": {
+            "sha1": "a73d2beca190dbffcb0f256622465c65d0cdc483",
+            "sha256": "db8e0369a3f24a24a1c6dde8d55be14394c2faffa02d64cf2781bec24911ef84",
+            "sha512": "a87c63ddac82b637f10a67d0eb237b832ac3de246550c4468c5e8c311de35a3e407ea8088a01a2fd41c8b775bc5a0ed57dc1741d83431fdeb1200a1d74ea4ec8"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.40/nsis-2.40-log.zip",
+          "filename": "nsis-2.40-log.zip",
+          "size": 361499,
+          "hashes": {
+            "sha1": "6963b0f8c080fc58955fd175a8651d8abac03f79",
+            "sha256": "4ec7464d9748eca5d9932020c3650508c35a3f2096bc4b3258f71b471a72fd6e",
+            "sha512": "d1e85ae6382f46834e8ef18a03fd6fe471ba2a5095f710763bc75e02ef8e772be276e151cd2fdda9917e8432f1a5faba74a5182369319899152b6933cdee5254"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.40/nsis-2.40-strlen_8192.zip",
+          "filename": "nsis-2.40-strlen_8192.zip",
+          "size": 349703,
+          "hashes": {
+            "sha1": "8f9deb54bd470e5aa582e109d9356d2551b6a6eb",
+            "sha256": "8ddb9cdd326ed1afb56698e7bbc6d1d8c157f3486c7008ec8686c91f9fe457be",
+            "sha512": "8fcee7b75a79f0cd4cd63dc0d390a2544038535f29730cb50c38de5599038ac4516992311dc1b6464c6aa089e25bc64505af7eb952f506d9fc9903ec0e4ae4da"
           }
         }
       }
@@ -986,6 +1976,36 @@
             "sha256": "9c683827d4491ee9f43d872ea0cf36f1667c0f6552c2ab8f703e98ed586dc0ea",
             "sha512": "0cf2711cdc17fc7a2e976f609f5bf8218b9d40176ff29860a9ac1e5017458ef8441a68c8b58a60a55d1829bb798dbb8a35dc8ad3ea22668c543e55feb0685525"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.41/nsis-2.41-setup.exe",
+          "filename": "nsis-2.41-setup.exe",
+          "size": 1577504,
+          "hashes": {
+            "sha1": "bca2c03d835e668a6f4a6f0c08a1b083e809a1c3",
+            "sha256": "83a20dd0e104b187c13b57a46d8a14a13caa71aa39c106874502bee5b37d4269",
+            "sha512": "b94bc38e04dd9783c5e5a7ae9e709cc45c782211bf2e5a5e94ec404fcc75a18199cfaef0ea18684ca16a03b1a033fdb51a5c03bf2bb9663ff6df0d8768e0b5b1"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.41/nsis-2.41-log.zip",
+          "filename": "nsis-2.41-log.zip",
+          "size": 361498,
+          "hashes": {
+            "sha1": "ecd7a0225a132841cf1bb3e0655655d0070f62fa",
+            "sha256": "be647d75465003cb641e2956d7a53e5630bb9b1e7a23825333718600a7fa2854",
+            "sha512": "74168b58d1cf727278eeae58822e841db79d2fe487a1933fbc040013a0a9cf3d292aab83024e23ebad2780a0c15e23d5c3386270340c3f7cc47c786410eff2d3"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.41/nsis-2.41-strlen_8192.zip",
+          "filename": "nsis-2.41-strlen_8192.zip",
+          "size": 349703,
+          "hashes": {
+            "sha1": "421db4ccfcf1ec238557bc756c018a3d2cd6c11d",
+            "sha256": "a0fdcd21d9bd2fc2fb3ddc00b4f0132f35d045cf767fa8359dc55c6b0deab260",
+            "sha512": "7a6925576ab9e1b1df64b7caf1f3d82e7ced6612460fa7e92fd570377840ad1098ee8261c0d7d129fb8806b4fdcc2735534db82831fc29740a12223f5eab1648"
+          }
         }
       }
     },
@@ -1014,6 +2034,36 @@
             "sha1": "2087eeb8acc7a8d76b9abb0e4e8828077baeca55",
             "sha256": "bd8eda89865c4e3b72734e123fab294d5c78fc79d0f8e83485c6773c52895da5",
             "sha512": "bc9bc38e4238b3a5ce82df99fbeee8cdbb407d774280cad12a210a359242a64ff0ae2411829ddf8f4b00e3c81d95bc56d01fecc99fae9ac253199f4a2cc8ab95"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.42/nsis-2.42-setup.exe",
+          "filename": "nsis-2.42-setup.exe",
+          "size": 1582691,
+          "hashes": {
+            "sha1": "ba87c8376b91991110571620fdf66495a6cc0883",
+            "sha256": "427adb3e87f03aa0e55ae12c7230944211424ed6acf783e89c54398ea27c5589",
+            "sha512": "28c201d4125f08132a3710b28bdd9b09c9a2f061e76b2fd78131f32537b391b6553b11d5de925747b8615af8494f5ebe3f93b62a95adc6f8954d2065b8a25c44"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.42/nsis-2.42-log.zip",
+          "filename": "nsis-2.42-log.zip",
+          "size": 362627,
+          "hashes": {
+            "sha1": "66d74224dd692373899b7aa554a160d89383f73b",
+            "sha256": "773112ba64b3ebbd7e97b6c572cf746edffb7f3b71eec54b1e7e12a4e9e7ebb7",
+            "sha512": "e794763071ec62dc45cbb8978ec01b5c903e46126a025918a4dbf373856d6a24cf183d6ec01f73d9c9f874fa1507ab9f458d31de7bf079c110ba0f797592f755"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.42/nsis-2.42-strlen_8192.zip",
+          "filename": "nsis-2.42-strlen_8192.zip",
+          "size": 350927,
+          "hashes": {
+            "sha1": "6e4ae392a44417a7b8bb44fa808f722e9baaa4b8",
+            "sha256": "0d95771cffc6ef52ce0cff489146bfe5996c6d755e63c83a54e8bb7d81cdf718",
+            "sha512": "b6dcbec6bbc423041260fd5f57917bb215794141f575710525dec66a0a875530038efa8512cd353a1bdb22075021f0bc0fc8ee67458688ad4d5b27f47c57913f"
           }
         }
       }
@@ -1044,6 +2094,36 @@
             "sha256": "792a55cb7a967906f2b14caa328cbc08960af00a684b18a8832adbcd327a00fd",
             "sha512": "f6d951c5e569ff00a65a0786d514f7f9a35a6a3468f2c37ec3bcacfa4871d55639d0b5fb7cfd0511bd814434dd685174496dcba5b285f6d64098402fe38fa42a"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.43/nsis-2.43-setup.exe",
+          "filename": "nsis-2.43-setup.exe",
+          "size": 1595403,
+          "hashes": {
+            "sha1": "5b96ee8b24407f2787852aa7252250d84fbaf28c",
+            "sha256": "d3a3d9ba9580ff8a5105a2ad94ea6a498f3a8dc829fe0b24867340f7257daa5c",
+            "sha512": "64ae4098509875b44862ec3c821c515921d7754376048c02f8a8b4567601c1bfa36273c780ab6111a630ef83de3506c2c2e562438b49cf833d965e1e7e9b2820"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.43/nsis-2.43-log.zip",
+          "filename": "nsis-2.43-log.zip",
+          "size": 363198,
+          "hashes": {
+            "sha1": "a2123bfc19abd524600e2ef03feb2a60dbad1dd5",
+            "sha256": "883aeebbb6aa23c1c121f657647bbe457b24b84c652389d8bcffc4c500332b6a",
+            "sha512": "e575c9c5704d3249de035bde1b8d03bc456e7c882887db891f9acc35df561a99eeb13c5a2b5769efdee9aef7bb08de3b562a9d6747ddeaa506870745a57ad812"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.43/nsis-2.43-strlen_8192.zip",
+          "filename": "nsis-2.43-strlen_8192.zip",
+          "size": 351411,
+          "hashes": {
+            "sha1": "add532a2175c0325704971264f43e1cec4033bd6",
+            "sha256": "4fea16ef0f1fec38b7eb4ea59280ee8bed8fdfe3c3aa0fd633da34b76c1294de",
+            "sha512": "a2c4f1f5f50dcab45123c40684ac7f9170d67b9c665dcc9f341141ea3e1c02bd92bd1f80ecf59661646e73141297799ed72cf0addbd6a835973236a7a8a08169"
+          }
         }
       }
     },
@@ -1072,6 +2152,36 @@
             "sha1": "07db4bcbbba7b66b4e1553c2d6ea42ed8eaab66a",
             "sha256": "1ad1988962a0d4175fc6a3c62ea5ed4d06341c4bd8528c2ab678b3d11c8d6cf6",
             "sha512": "6c8a323f4f9e9f311d8bf0f9c2bf14afbcae4fd1e973124670ffffe2922ceee795421c5597e386e7a528a73b56a1fe1e0aa82296f6fad754a802f09adb89ffb1"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.44/nsis-2.44-setup.exe",
+          "filename": "nsis-2.44-setup.exe",
+          "size": 1593907,
+          "hashes": {
+            "sha1": "1d7965abf1dfbb06d29cb6ffe8138cda9a1150e1",
+            "sha256": "0fe72fe3ef7dbe2ea0357b7f5b7e79b5a307ee267232f0f28e233cd3b929542e",
+            "sha512": "6900f14863efb24d3bf0c83fd26e19957fb07f1a85fc8b6be1c059d2ca78c94d9d9bd6bad6917165cfeda20798ffc1305d3275e68f8e67a02bb00073979e2ccc"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.44/nsis-2.44-log.zip",
+          "filename": "nsis-2.44-log.zip",
+          "size": 363283,
+          "hashes": {
+            "sha1": "82d9dd08068e60fcf0d9897c0809204d8c5e9b4b",
+            "sha256": "1a4332ada4f2e4523f8e39db0ea286469a0c5509aad054e37b328910ad0dac7f",
+            "sha512": "fabfd8a56476349b9c57a6c01305aea48d738f7ad587990b632ca85100dc7eabb6c12b14ccc8a2e7d33747dd8e5bf674e2800e7c0d5f42aff4d0fa7f5dd31253"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.44/nsis-2.44-strlen_8192.zip",
+          "filename": "nsis-2.44-strlen_8192.zip",
+          "size": 351474,
+          "hashes": {
+            "sha1": "d0dd926df201cf6ce4424e6295318ccdfe1de642",
+            "sha256": "8d068c4458d0cb749e9e2b1e0cb7f24bf76bd91aa7943ea40430dd592cb30e11",
+            "sha512": "450e2cb5f2908fcb45a0cf611921c6f798f472be246899fa22b1115f02d552779dabb9e9022cb83adc577bd012229091b102a9c1cd63c200c7d3be03c7be2da6"
           }
         }
       }
@@ -1102,6 +2212,36 @@
             "sha256": "e46c7fdce27df79d1a20eab56b68e293aa5f45f9329c43014a39ceac226fc8cd",
             "sha512": "24276ec6faf3b548f96c912dfd3f58274a956f7f7d7c263bc2ae5ecb8414a4d29ce22fcece39fada99b04b5b4c49f22a9c89041ea6ba51edde1488d72c1f3b51"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.45/nsis-2.45-setup.exe",
+          "filename": "nsis-2.45-setup.exe",
+          "size": 1598143,
+          "hashes": {
+            "sha1": "6b338a3822ff8e1c733dd741c83145f94040ea6b",
+            "sha256": "0f514e01335f02096594716e4e369ca596e8bc5a69eb64ec5381a22dc79c9db8",
+            "sha512": "55a5802215b7dd04c39ed41d45184d36393f0e6d32e597c4d1bbf289e00e93d53a90c51a386625411014a167dd390520788d0108048c2d0d18807b9df30cc02e"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.45/nsis-2.45-log.zip",
+          "filename": "nsis-2.45-log.zip",
+          "size": 364020,
+          "hashes": {
+            "sha1": "2b44c2f48cc9943b71c1246e4910182b8cc091a9",
+            "sha256": "1e34ddb983dc27bd447f1f8ddab19af4cd267c15af7fb073cc05576e0df6eb41",
+            "sha512": "8ef3427afc45e4c7becc8791e62da57b0df4949619dcd9fed6df591016b68d692c170d182a66065ae943c185ac9e9cb09f5f94a14e431339965cb801b995c23a"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.45/nsis-2.45-strlen_8192.zip",
+          "filename": "nsis-2.45-strlen_8192.zip",
+          "size": 352161,
+          "hashes": {
+            "sha1": "00e0e5c81dce3c57e3149868b89af1c180a5595d",
+            "sha256": "f8cb14687d722a1630002d4594c3671f34c03bb8b538a1650ebbf7685e3952aa",
+            "sha512": "543d5c299b79589b725033b8f55dff959cad2b5939d6ae52b96faf79c4fd00a4ed580ce3c8587740f0beb98ce7730740067abe54169991fa066e577ed41229a4"
+          }
         }
       }
     },
@@ -1130,6 +2270,36 @@
             "sha1": "2cc9bff130031a0b1d76b01ec0a9136cdf5992ce",
             "sha256": "f5f9e5e22505e44b25aea14fe17871c1ed324c1f3cc7a753ef591f76c9e8a1ae",
             "sha512": "8716cf6dc086d8b9eb3c707b3a65790bf2e2b41116243d86243514ec6b2db7c508dedef027863bbd6650b21ca5f94ef7dd6706fe14ddc151c4548ecb15858ee6"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.46/nsis-2.46-setup.exe",
+          "filename": "nsis-2.46-setup.exe",
+          "size": 1598970,
+          "hashes": {
+            "sha1": "1a0f9ec81b39da809cdc9495166a2a1c9a79719c",
+            "sha256": "69c2ae5c9f2ee45b0626905faffaa86d4e2fc0d3e8c118c8bc6899df68467b32",
+            "sha512": "1bd45e4147917635e1942d96448eb1bdc36049482f4b9c759a8d07c6032641f005f1f7e59e3b7bf242f0aaf9fcd7c1c3dd9ff306afa04065204a16c619f929e7"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.46/nsis-2.46-log.zip",
+          "filename": "nsis-2.46-log.zip",
+          "size": 364025,
+          "hashes": {
+            "sha1": "c1be218a57383de9d69a3e88ebeafdb0071e5100",
+            "sha256": "b1ba3b81e21f88f97da0d076916bff25884407700b04519c7bd15e6d496ff425",
+            "sha512": "2344e235799d9628a1a2ed5c9793182b71f2fddf82e337a2f1107dc4ba8c8d826a7395c292680f1b7fe45d34e21578ba0c8474d2a32d506531b84ad8a26f26b5"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.46/nsis-2.46-strlen_8192.zip",
+          "filename": "nsis-2.46-strlen_8192.zip",
+          "size": 352227,
+          "hashes": {
+            "sha1": "1534fe63749009472c82f6bf960a7da7201dda06",
+            "sha256": "3ba22ddc0f14dbd75a9487eb6c9bd85f535e7038927d251103b97e0aad94eead",
+            "sha512": "1e7bd8897e705f7aa280a33dea49f544e88491f1df8497e6ed69d407d008c08831b22e1a380b4c9e79b3b63745d53d2863455c60175b29e516a007b43b035da9"
           }
         }
       }
@@ -1160,6 +2330,36 @@
             "sha256": "e022c63b2c648531854f533b8cc13cdf15c2780017c931255cc92d9f84e87ee9",
             "sha512": "2aa43ab9f918be9370db033b8f6468948694f0f610367ff4b5576bd409881a9247be2964feb91254b5aeb5e7bb5e84ecb82d2fe20ad15bbfb8a5a411d283c7db"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.47/nsis-2.47-setup.exe",
+          "filename": "nsis-2.47-setup.exe",
+          "size": 1422969,
+          "hashes": {
+            "sha1": "43545716316b4bac9f5bd1cbda86fd4d4be53796",
+            "sha256": "8bbe347fd0d4fd76501999fba4466119da2eccbc855246594613c6b079bf7ae9",
+            "sha512": "b6fb690392dd634f0c23d6b87ed3ea47c542d5be057d0728b1319c95748e28a78efc93b71acb99d4b99425e0a730d73d32a515776e43a08d5f9d88bad79213e8"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.47/nsis-2.47-log.zip",
+          "filename": "nsis-2.47-log.zip",
+          "size": 366541,
+          "hashes": {
+            "sha1": "86e563e30b87498f66f193eab4df451de7981792",
+            "sha256": "ed996057d96cc2f7f86b7334fd3e9e9cf0a8988f5fc89772512eb2fb8d66b296",
+            "sha512": "a0c4b71f87162769db8f1190b05e47356898adaaaec34cba06e06ac5518f7ae81e78a4062d253f7496193c89d75c8a35d6d607edc413469f6c414c9e26f21c8d"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.47/nsis-2.47-strlen_8192.zip",
+          "filename": "nsis-2.47-strlen_8192.zip",
+          "size": 354831,
+          "hashes": {
+            "sha1": "848ff34d5bc93a7f52309551cd7e99953232e502",
+            "sha256": "cf2e1235741ab04eb798a421c7356ea45ea202fb17b1cccaf05efcb03931c585",
+            "sha512": "6557f37da225f81e46bc591d08839213dd737cbbbebae02bf408e1ba51ed47bb55b3725e8e88df02b0b87d13c21470ddd013ad4ac575911a886f2ee6758141b3"
+          }
         }
       }
     },
@@ -1188,6 +2388,36 @@
             "sha1": "0ffa8f70163d76a11706ba3fe3050ec7729a30ec",
             "sha256": "0d323bd2e1652d0b02bac975602f04bee2babc536c9c93fc52c43f3018c51ea3",
             "sha512": "1dbe0e00ad0c0efd62c1d1dbdd4ac309ac972c1c6aeb204e09aa745f8bdcd65d935473d970f32f0224ba5548bd78bfb6bc0f1691fb302d9b1dfc0a3b1a765f73"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.48/nsis-2.48-setup.exe",
+          "filename": "nsis-2.48-setup.exe",
+          "size": 1608657,
+          "hashes": {
+            "sha1": "29175e85cad3975615aa5935136f9659f2cf7b10",
+            "sha256": "5f71f60bddfe5a4bbbeecef957c03a7521f030702f735ec941405fbe6a006370",
+            "sha512": "6d072f89295a0448d147a4e70b597b6e2530bc9d8b2296d3c780e8b1a92bc3985faa51d6461316959e98e375c679023ad3b1a1f60939e6129e54478dab306684"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.48/nsis-2.48-log.zip",
+          "filename": "nsis-2.48-log.zip",
+          "size": 366539,
+          "hashes": {
+            "sha1": "f0bdfe3055f5478275ad040652f34a752a146c50",
+            "sha256": "fe6e0ee3568bcfd28e3e619d70e63b501ebf8c7643b7c61233dcbe79e040cd30",
+            "sha512": "0e6d217d066e17af7a2a1c67373f6ebc60995e22e5c0006fdfaba4c9048c8f821dbd45e836169e51ccbadd6cc03cee3293f7364f0b38fb72e6cafc84412d557b"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.48/nsis-2.48-strlen_8192.zip",
+          "filename": "nsis-2.48-strlen_8192.zip",
+          "size": 354828,
+          "hashes": {
+            "sha1": "d191640948438086cbb22854970eb01e99ae6665",
+            "sha256": "c980f20317042e927ab881a5584d3f7ad0c259591a8b95efd15cd09571a5b45c",
+            "sha512": "d53d150840c6413ef25b944f5a7c5615c4fedda69fce479da4e2d47a7ea85d16b3bdf4bee92678e1bf295c6bff1bf54cea162dd58ba1b9cc5ee33f7f42e9166e"
           }
         }
       }
@@ -1218,6 +2448,36 @@
             "sha256": "b9777b376e4fc7aae05e89aa6c52a1137fe443952931e15cf0382b3a5d198512",
             "sha512": "a7a5bad66f51a74c351185050df06cc85b603ac71c9380103118413212950e1d26e5473e94ce9aeb8ea84002f1aae6c3dd825978665e1ed80f4bf6cc0180ba8b"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.49/nsis-2.49-setup.exe",
+          "filename": "nsis-2.49-setup.exe",
+          "size": 1608753,
+          "hashes": {
+            "sha1": "0011f41b852f3fdde38c3fef1cba3bf929712a6a",
+            "sha256": "3c3a6fdf5de78e5e8adf08df43a053a8cd7c3480f9b887ffa079a7e0de75c7fa",
+            "sha512": "87f784baa29edea069ae4dc9ba9a57c7e202905d16269cb2aef73b267713d62db5634a179a12d7e852a4e0f82151bea9b376e123d9d4f1633a315e99f4a08024"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.49/nsis-2.49-log.zip",
+          "filename": "nsis-2.49-log.zip",
+          "size": 366604,
+          "hashes": {
+            "sha1": "215bde220740390de3d2865ae0911b21b8ac74e4",
+            "sha256": "84839367059b3a295604721294c7c36bb4fa64eb0813f510b0ea6d10bf4ed6be",
+            "sha512": "253f93e46c0e5074623c353c22f442631575a55cb10e4096b6793e3581dda50171a97f44dfb4c704a3b90918626c49ac89fba9e9db92cf876a2f168d50fbe8ef"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.49/nsis-2.49-strlen_8192.zip",
+          "filename": "nsis-2.49-strlen_8192.zip",
+          "size": 354863,
+          "hashes": {
+            "sha1": "12359201e099c11ed0422ea7a5780242411df8b9",
+            "sha256": "fdb9cbdb9e9d2b1b83f19b4f7680b922481326b317dd503d37590df0bda0068b",
+            "sha512": "ba08280ed0c4887c711171ea7ead788c3c46e3aeae9d8882d3b5194df45ec605b8adb8317ac8c4f7b464cf8ff7dd58799e81dbf75060cdf60691f4ac5e259b4f"
+          }
         }
       }
     },
@@ -1246,6 +2506,36 @@
             "sha1": "3748b81b83fb3d717da0db4178c228ac6e2a0543",
             "sha256": "3fb674cb75e0237ef6b7c9e8a8e8ce89504087a6932c5d2e26764d4220a89848",
             "sha512": "6c538ce8439a0ca1b8f1a84fa076d52472baa79d5f229983ccc16824fdbfa2ea8f40024fa4d6754070783a5a320169b012673e9e954f52ef7e9acbec606b6478"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.50/nsis-2.50-setup.exe",
+          "filename": "nsis-2.50-setup.exe",
+          "size": 1608264,
+          "hashes": {
+            "sha1": "ff93bc8d84c1abd103dc7bedb35024cff8228e4a",
+            "sha256": "a3e4ac1dfe57d385c2a966c5f283ad0eca8fd0f66c551645cb637f4ae712e161",
+            "sha512": "65cdca63afad79c08b47f7a75084a0c6588cca6120218787c4dced52f4473f30f73cd4c74ed1cbd0d13cd175f9283e44d0d58e819340bccbf1a4fe15a2d6f7c2"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.50/nsis-2.50-log.zip",
+          "filename": "nsis-2.50-log.zip",
+          "size": 366826,
+          "hashes": {
+            "sha1": "34df4b06e8dc414eaf1215791e12505095aae43c",
+            "sha256": "8d62491dbbd50f3cb04508510ed3ed130e87391067fc75515b01ee925d72ce35",
+            "sha512": "ef52024f48f0c51edec571ad80046be78cd7eca6059a3591cbb670982d6dc0c8dc59085e0ebc4df113515b05833d15d6fc8fff7fda6836a2361dff4a6726997a"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.50/nsis-2.50-strlen_8192.zip",
+          "filename": "nsis-2.50-strlen_8192.zip",
+          "size": 355117,
+          "hashes": {
+            "sha1": "fd53c6c6f5505f21e43332a3faa3cc60561c4476",
+            "sha256": "d523bdd4628089937a511ac8a3d78d9b4f8c3e3daaf58a8f9ab135a2a2227e21",
+            "sha512": "5a8ebc63deeabcf05887ab40d7b7b57e2d7b342c8947e3290d6a0ed8959e90d5085dbb0ba6e3258f5a9fcea7421cdf850cfd009ce9e8f3b3c423f6200c7367df"
           }
         }
       }
@@ -1276,6 +2566,36 @@
             "sha256": "43d4c9209847e35eb6e2c7cd5a7586e1445374c056c2c7899e40a080e17a1be7",
             "sha512": "3019040d84b1afdf398327bbd55cc2ae66336deea200b6506f1d474359056713fbcf51e8a06f32fece81313da35376cd3916341f2cabfa12cefa92f91ecf6f08"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.51/nsis-2.51-setup.exe",
+          "filename": "nsis-2.51-setup.exe",
+          "size": 1609632,
+          "hashes": {
+            "sha1": "2d321cf3ba700eee4e2ca234219708a6fb3693c8",
+            "sha256": "8a4a86bd028793038a4b744281a4df436948f3d1941adcb68c07ba6e42fb6165",
+            "sha512": "3b2262a0afecc78af8bb8bab9cadaa2e70c4274b8c2caf1cd1f90903c874dcac1e7dc835ccda42a99513faaad61c1da5b2a99292ef5d729bec8e5a5b24d6328c"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.51/nsis-2.51-log.zip",
+          "filename": "nsis-2.51-log.zip",
+          "size": 367647,
+          "hashes": {
+            "sha1": "e1502c41286cbf906a68818c77b7b37e184800bb",
+            "sha256": "15e0d5623c9156b90234e4020b21347fe6494de831f630844f3e2e38388fdcec",
+            "sha512": "2b3422d8b129b5ca18e33a26668fd34f1ae8228f46582820555d25f8389ed10fd106a113ff754a415db9517a08b9eb18ee7377750a2b9488c94776a62b111d26"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%202/2.51/nsis-2.51-strlen_8192.zip",
+          "filename": "nsis-2.51-strlen_8192.zip",
+          "size": 355670,
+          "hashes": {
+            "sha1": "204282d0a9f058aa43b886ae9009ead25aa28fa2",
+            "sha256": "d1f3739690d5cc53fd46ef131ac1ece8e80d89569d01beab4cc69016adb9c7df",
+            "sha512": "29a60c7b060a97b950b252979b71ce4897c8aa0a8ac7ebaa72bca841ab8f2bf1142afdf0a0cefb567337865354faeab5e4897b06e743c330e5d7654e564e2012"
+          }
         }
       }
     },
@@ -1304,6 +2624,36 @@
             "sha1": "7c92529a41d119e73e523d37bbe60ceede3cb061",
             "sha256": "be23f4c5d8377390c074675d22116ea019b5f605dc557523da6e8bfb177514dc",
             "sha512": "43ca13291fa6a0f16b9db2d094511cb29a10323e4d19a27808d6cc416e37ffe235ce2a320032e9f2c5fe94333ac9fcbf40a754c3f890b00dfc44e2dc7473316d"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0a0/nsis-3.0a0-setup.exe",
+          "filename": "nsis-3.0a0-setup.exe",
+          "size": 1704463,
+          "hashes": {
+            "sha1": "fd284e1d331a99d3ab6d449104c439b7b311de44",
+            "sha256": "e1f69b0f61a5a87d1afb66b32e114741b2f727e353c4892f6ed3b9c84cc03474",
+            "sha512": "d4aa4c3e11c5b5a04b4e9e00057611606c269ba2763e3deb53ae65361a0770084af8fa8b70f2fdde7ea9313c816db5cc261ecf31efc45660ff7cafe2ea2ad46c"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0a0/nsis-3.0a0-log.zip",
+          "filename": "nsis-3.0a0-log.zip",
+          "size": 534437,
+          "hashes": {
+            "sha1": "25b1b2a14075c114203942b7f8981810f6c3591a",
+            "sha256": "1d9c6be7347149c58086092819ab854dd5e78bf80d0c9fa4c280cb9c603af844",
+            "sha512": "64452aae7f8b0f072047a87060829df61b131af8bfc9f368a559f044ebc4894285aa72e0e6ceb429658e881c1c4c4ea26e889ac9e01eb670fd10262a3b15dd66"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0a0/nsis-3.0a0-strlen_8192.zip",
+          "filename": "nsis-3.0a0-strlen_8192.zip",
+          "size": 509561,
+          "hashes": {
+            "sha1": "609d89d0fd674bffdc45f4c8dc069149e0366faf",
+            "sha256": "8cdf0718c7ffbeef1e1db0687daf1bf7d71338d38f0f8958f6b299e6d8dbe608",
+            "sha512": "532e11d2fed36edaa5ac678b83e66b47dbb03edc9c80176a6c1545fee587b4d387318aec62c9a31012706222ee55d7ab50ef0da194eb3b885e663f0078a1fad5"
           }
         }
       }
@@ -1334,6 +2684,36 @@
             "sha256": "f8aa07470bbf46dbbaf8bd1d9ed82ff7e03128349d36c34eabf14f0e25651f67",
             "sha512": "c13fa5c3fd5fa17488920bfff59a3638a331706c6773d6c827d2e5a714efefe89a99cf979a03d37581a10c3cea83f32681a899f8a02e0db855b5fa4651c7238c"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0a1/nsis-3.0a1-setup.exe",
+          "filename": "nsis-3.0a1-setup.exe",
+          "size": 1701403,
+          "hashes": {
+            "sha1": "93a5ad7b5adc487224e6612c95f835ffd63de0d2",
+            "sha256": "80f754b2582561df38ef04294b6794c8786c527c9f1f69fe756307432ae8fd87",
+            "sha512": "82f0d6ba7f36a9f0af8a8b6401f926729667e21f6212f66fc1b1bc07ccdda4c091c9a837e330626242143a6bcfd5da4a5072c02260f529849987d732a7899d60"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0a1/nsis-3.0a1-log.zip",
+          "filename": "nsis-3.0a1-log.zip",
+          "size": 520748,
+          "hashes": {
+            "sha1": "be1f2dcf95121f6543fc1a3a752637a2b52c1cb9",
+            "sha256": "b34ae51811d52ccce128b3238a954a7aca25ef08177a8deddfe8f1705c7daa09",
+            "sha512": "a691ee003ad865f3bfdef796695774fd5303bced696de16d3df71e53ea5b2ed669d3c0bf80f12d8da6a540576ce48e1dc99b13fb8c8504506cf0e2afaa10292f"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0a1/nsis-3.0a1-strlen_8192.zip",
+          "filename": "nsis-3.0a1-strlen_8192.zip",
+          "size": 495888,
+          "hashes": {
+            "sha1": "4b9c9124f0f07f507a292cbdefe1d7c55a713f15",
+            "sha256": "1023a37132a4188cf8466f0067b67cda563973bddee7ad664ee97561d552423d",
+            "sha512": "b02487f5fbb4b1face39ad813c514ccf636ea45367d241550780080b3f4c1c1b555ee120a13ef8dcb561e8ed53f24a5d946ceccc88c2f1bfcba3ac7f2744fe55"
+          }
         }
       }
     },
@@ -1362,6 +2742,36 @@
             "sha1": "aef6e434606da2b47bafba5a36bb1f985148c919",
             "sha256": "b5ad4c7afcc55b38a0e8efbe1e1cbff3021e6366f3300fef63ffb0683cb0c082",
             "sha512": "d0ccd2a9201d3a774548b1169ff10ab49963db32b175c58e54b7e5624c20a16785e6e6e5216272f6178b4d0718d914cd93b336a79fe531a320653ce1fab35606"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0a2/nsis-3.0a2-setup.exe",
+          "filename": "nsis-3.0a2-setup.exe",
+          "size": 1632769,
+          "hashes": {
+            "sha1": "ec28373938349161884095932446579906104515",
+            "sha256": "3e2cdf34e825dbfa63885149014e4c48ab00abdb65c7979aed9865dd6de1f70b",
+            "sha512": "1a2bef6a51ffb5c430ab85c7f711b913de4ef78371e8396ad1bd442453f3d13d9ff4119a62d23290227915ccf24411ebef5b4f04e457accc40bd48750387acdd"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0a2/nsis-3.0a2-log.zip",
+          "filename": "nsis-3.0a2-log.zip",
+          "size": 476602,
+          "hashes": {
+            "sha1": "06698de8f219e7264dbd860cde2d47a9634327b7",
+            "sha256": "26322efe688cae31a6995167dd5128ecc9db3b81b5f0e3a5b37c924d75abcce6",
+            "sha512": "7b7e84ed54cd8c50befd2bdd63310b0dd5598fe5b36638f0140a2ba2557d3b249451d93cd3865707654dbc1521f62259e1ce8dd197555656b92ad4c502448aef"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0a2/nsis-3.0a2-strlen_8192.zip",
+          "filename": "nsis-3.0a2-strlen_8192.zip",
+          "size": 451942,
+          "hashes": {
+            "sha1": "fa47063816986b54f3185e84b9e0b6aec5351c97",
+            "sha256": "9cb9fc155b1207534c388016dec6cf60c6a498e39e801878ced2ffb26a4f1091",
+            "sha512": "1a7fc0554f16d34ca01627d773bf37b309f17c610e7bb455a4a001a669bd943ffac407a76f8134c62a3e84ee2ecfbbc0c241d0c5e48e1c7e43b52443bc114302"
           }
         }
       }
@@ -1392,6 +2802,36 @@
             "sha256": "24a3b1f89aecbdf14bac9123ccb26c19ab7cd1aabc41173d42b7a43afb5c8951",
             "sha512": "d420936e083bff8f4a2c6ca510668bea81a61867602ac7083bdeb0e2b36fd680d8111bc929ee76981eb91b46415187a2a3c118e89d30542f2fa65bf2b52e5050"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b0/nsis-3.0b0-setup.exe",
+          "filename": "nsis-3.0b0-setup.exe",
+          "size": 1631314,
+          "hashes": {
+            "sha1": "e54a95706d9e5de41ad23032273fa886570c36f9",
+            "sha256": "f246da635d930dd4d9126964692401c470fb9368d492db5c89f42afa34a536db",
+            "sha512": "394a6d512aecd6344708eceb192320381685da675a8a50c9787baedaa58d059439451da3a11a9c7d7c2326b467c988be0815d6702a7f6b195180200cc5ae94b3"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b0/nsis-3.0b0-log.zip",
+          "filename": "nsis-3.0b0-log.zip",
+          "size": 477949,
+          "hashes": {
+            "sha1": "18de63da8798e57860dd0727de523fc38c5461b0",
+            "sha256": "4e2792b2ccdf529e46a24611d4c8c8d275c1f67818fcd4d4fe1b8b06d44dabae",
+            "sha512": "fb01afa3a1dcdf316f1f16db5d3f3b149fa75c3cff43862079518c3bbd81ab7c3e1cce092688a4b37c449919d08cece9a2ca84123e79e1eeba36f1bb6815508a"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b0/nsis-3.0b0-strlen_8192.zip",
+          "filename": "nsis-3.0b0-strlen_8192.zip",
+          "size": 453290,
+          "hashes": {
+            "sha1": "c2fc3b9274129e7689790cad2fed2b0132c95bdb",
+            "sha256": "788d158377fdc05f63ebcba300ebee6c15adfde82cb4d87e29be6a9a4de2ab7a",
+            "sha512": "e9ea5666640adc8b51ea72df42da82b0d988128927b66cc35a96a66036b26715cc61cda90e04a7d28a68a141fd0048cb8b3731973de0c96990595e48f515a184"
+          }
         }
       }
     },
@@ -1420,6 +2860,36 @@
             "sha1": "84cc08f56adef72a496c5f01d84481f9cf790608",
             "sha256": "7c187cb869d0c2554f1bcff9e9bfef0a55fc6f5d5001b068382d5103d44ebbe0",
             "sha512": "dbd8a0b0dae460f2d2a48f9c2219af6285b462f55659d7c9174bf55a509bc4502e5fc929c35ae903537a5e602c83a6be03a9d8352879718114d1eece80823c05"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b1/nsis-3.0b1-setup.exe",
+          "filename": "nsis-3.0b1-setup.exe",
+          "size": 1641132,
+          "hashes": {
+            "sha1": "a46953a4341f2685145eb076c54952346d8b6b36",
+            "sha256": "7e5c203584c538205b345d91249fca8af03a8cf186c8c870a86374812d8103a5",
+            "sha512": "c9c9ba8d272a9719370fafd3f01e26179909b47ed60a605e8d415a382d2a2691ef174d4dc12002a9e5b936590076f6cc1d240efc4c36341317669384b8878778"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b1/nsis-3.0b1-log.zip",
+          "filename": "nsis-3.0b1-log.zip",
+          "size": 480807,
+          "hashes": {
+            "sha1": "13b0384bfb4d6531cf4ccd35f536fabc53a9ea8e",
+            "sha256": "dd4831c2bb6169dc232ad20ae2ea427e3192ff8457bca10d73d46c5982c045d7",
+            "sha512": "8e4d1ea323f69387b854474cb90b91f549d9864199f84c6d3e052e9b8135848af74d0e01e954cf09ef73d114153ffe16e8f540bf6fb0c5f22ff0a5c331db9312"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b1/nsis-3.0b1-strlen_8192.zip",
+          "filename": "nsis-3.0b1-strlen_8192.zip",
+          "size": 456072,
+          "hashes": {
+            "sha1": "c0c7e288ab85638bf1ce7208190ab02003411710",
+            "sha256": "f69bc204974b288bb6d3856bc47fc32adbe42e82e6502304ba98476524e4e234",
+            "sha512": "17753661d3a9064127cbfc007f5688e4b9d1fd088242e9509234a46af476d076c41abd21e0c080ee4c21dd574ebbc1483a892b17389fb6eec4c5f9f268422adc"
           }
         }
       }
@@ -1450,6 +2920,36 @@
             "sha256": "c0831be3183f7b266294f4db343ac8467fb06c1bddc4881c764bdc6619c8d123",
             "sha512": "d19b50021c4a415cea371f185013d3ceee3a5211599eae35df8c28f710546c73ce8bab07ec802fa88fcba7008ee93ce180befde40922a4478e79f90c37ad3bd6"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b2/nsis-3.0b2-setup.exe",
+          "filename": "nsis-3.0b2-setup.exe",
+          "size": 1642658,
+          "hashes": {
+            "sha1": "2ac0eaf28d4d384496e8ff2984451391f85c06c6",
+            "sha256": "f2b3c00a862ab93ceb5e22beb3292ea205e9036c527807113badd34a41b54150",
+            "sha512": "47938d5016b036e163181e9727c2ff615e403a4dc2adadbe4920b06aceff51a09ebb569c4870dc45a3189523b369a000ad20f762fec2574b40d58f208c8b2318"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b2/nsis-3.0b2-log.zip",
+          "filename": "nsis-3.0b2-log.zip",
+          "size": 482136,
+          "hashes": {
+            "sha1": "5b5023b69a7d667b475a0f886f0cc29624675cd9",
+            "sha256": "9a067000adc5a9e94cc5b4c9c5e95aea995478fe890784926493eb9db47b4e03",
+            "sha512": "b917c122aa17afd2d10b7aa4b75470ea8694acf5840413c1f328d74867be75e6fe30f7c23a487456ff0620039811e08fa54c4379f23ff586532bb795a7b396bd"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b2/nsis-3.0b2-strlen_8192.zip",
+          "filename": "nsis-3.0b2-strlen_8192.zip",
+          "size": 457222,
+          "hashes": {
+            "sha1": "1faa5875b0bc506e49c48e0f4e30734d7920f01d",
+            "sha256": "af1390bb9c427e4ac7db6454256c0346fd0558b1992276f7cd0158025d963c92",
+            "sha512": "43b114e841f21069b18e3bc15fb31cc500295281e3a3b53949483554e691f7a56b0a409e1770078c77ee0d7a8b4b4789bee6ede7a6e5d26a01e2126c68459fab"
+          }
         }
       }
     },
@@ -1478,6 +2978,36 @@
             "sha1": "601b60c93e5492260b67d2e368b7c6f8050a616b",
             "sha256": "faf22d6cd4bd46780afcf22524a1de39bcc38c85773719ec7a1ecf002e308d3a",
             "sha512": "282d68a2c259389da3507a80732df07eae156b5ee62089fb468c51e6427dc0ab06776aa0960e0dcdffa517f0621cb79f5187d04b1b9e284ca25c35aa75bd38a3"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b3/nsis-3.0b3-setup.exe",
+          "filename": "nsis-3.0b3-setup.exe",
+          "size": 1700085,
+          "hashes": {
+            "sha1": "8c106ec11c6e3090ea1a33490118a7d95b84f36a",
+            "sha256": "8ceb2aebcc601a76c84961465e6ca5304931da30cb817f92d3522c96883bb711",
+            "sha512": "ca2d4f44620e30963067d34ab1ee6cfe3962866adbb07a51ebcf9d2eb1f7318d9e0a9735063f86646e32f573ba9b013489f08ddd3c3a94f29b3d5c425a51af11"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b3/nsis-3.0b3-log.zip",
+          "filename": "nsis-3.0b3-log.zip",
+          "size": 487190,
+          "hashes": {
+            "sha1": "a27a4c2ab50d4df641f5db3ac41b7201a6a518bf",
+            "sha256": "68deab7b5353da2b589390a04f51aba8b2600ada6ae06db64f31e4895ce5e606",
+            "sha512": "446ac91d145a2e65722468e9871b5a3cdb7e7487e7993ea5c3bb56a81ab82aa87bb122b0c55f8c3ae57f17cf270f85a737a7e49abb4e4370242cde4a9c1227db"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0b3/nsis-3.0b3-strlen_8192.zip",
+          "filename": "nsis-3.0b3-strlen_8192.zip",
+          "size": 462469,
+          "hashes": {
+            "sha1": "de81c6265d1bde7a976b4cb80b63835843e16596",
+            "sha256": "c8fb3825e003d7ff9a0678334c2334b228618b7d68edce0f0f0ff16e1dc98046",
+            "sha512": "6f189e2128a95e063e9c8ac34186c6222872ea221386d537689936a3afc6ae10d1947b314339e1e5927dbd19854180b71dde8b5e18f3914940e9bc3257476715"
           }
         }
       }
@@ -1508,6 +3038,36 @@
             "sha256": "4e2a98c96f470386f41dcc7fd3163935228f8833d6accd0884aa0f4cb960b232",
             "sha512": "05d44d66ebfc3f73eb08a583d766912e7e472f780e2d601741fd8fececf57ee14ee0f3c9f92433a1ba47e2862f56f7ee3a0bb35e3fec8bc1f0d006975a60fdb0"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0rc1/nsis-3.0rc1-setup.exe",
+          "filename": "nsis-3.0rc1-setup.exe",
+          "size": 1701017,
+          "hashes": {
+            "sha1": "88c5586549b37c5653a9d937c64184d2b83bba51",
+            "sha256": "f691aab1a91ff0e9ffcd3387fbf50282094d9eb655676d0bc15901530790109f",
+            "sha512": "2d6c87991bdf20bb3d12cd2fa46dac643c1ddb8f2fee49ea0fe724fb579b728bedfdb732d494e0270aa7fc19934229c81bebed4c903b2677b8de49fd26e2e22f"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0rc1/nsis-3.0rc1-log.zip",
+          "filename": "nsis-3.0rc1-log.zip",
+          "size": 487739,
+          "hashes": {
+            "sha1": "204251973314a3d23ccd5ec48c2790627fa49f41",
+            "sha256": "1b36709bba9469e08527a66b3ed961a6019cb3a9478483302dd1688d8563815a",
+            "sha512": "18301b7feb31a8848c84efe5d615da0842a4dabb0ac62d9ca0724a0440e78f7b2050f2b2f7cb2abefbf34e540091a83c781c93c1d0ea794d74289fb37b84babf"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0rc1/nsis-3.0rc1-strlen_8192.zip",
+          "filename": "nsis-3.0rc1-strlen_8192.zip",
+          "size": 463245,
+          "hashes": {
+            "sha1": "f8ee2f4bcfdf3c6bc368af532eb546c322e5d331",
+            "sha256": "2b44912b65adcdd92a47d6e3b0378a4b81b7d1e1ece7d9c0db82c3cdd724a4d6",
+            "sha512": "fb15a822fc6c31a20caca21a192185d40afa4840e05dba00613049e70f53f035aad8bcc378b3c1de1f1b2c043c8bc661dd97f71628e321fdeff28b9e68278451"
+          }
         }
       }
     },
@@ -1536,6 +3096,36 @@
             "sha1": "072d0f5c63b8836057ea38f2d6e3d6f3ef614173",
             "sha256": "259a5a80fa18ec73e1264b528a10666be07be6e02d8c86af7702ec0d7ae7dd30",
             "sha512": "7900ea43c55b50ae8a2a40b791fe06ef5bbe31539462f1959382c3246d4beaefc579e79179197965d752e266e70ff23b743d725416aa59232e9889e3edef609c"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0rc2/nsis-3.0rc2-setup.exe",
+          "filename": "nsis-3.0rc2-setup.exe",
+          "size": 1733155,
+          "hashes": {
+            "sha1": "f847e6fe6b3d61fbc2571f06d39988a3958f603e",
+            "sha256": "34af99979cdf30b6276e3089b790256835656d57864bae61181cad069e30cd25",
+            "sha512": "1912538461fd8ae795421fdb0bfd6e8262e7f41a4a385c9ea6ae111ff1744a9ee5309884d8b7ddc2d643dd450a31c7c87de7f3a1d4645810ec352468074e9b3e"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0rc2/nsis-3.0rc2-log.zip",
+          "filename": "nsis-3.0rc2-log.zip",
+          "size": 487711,
+          "hashes": {
+            "sha1": "540ebe3e9b1f72b4ce3ab16cbfd9857fd056dd0b",
+            "sha256": "b09a1b19f8e8aee84d3fcb5df7e30b23acf57ffe6ac539e87578697f1c0c6bb5",
+            "sha512": "dd39d69933300b728c6e454973f64790a3390c2ca6ef86978f023404cf7c425e0d5a44d6f4f16bb73fe8a85d20ace286df13e3445562976fde8447f9bd7b1980"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203%20Pre-release/3.0rc2/nsis-3.0rc2-strlen_8192.zip",
+          "filename": "nsis-3.0rc2-strlen_8192.zip",
+          "size": 463174,
+          "hashes": {
+            "sha1": "51b9c50598f26a9f164bd0aef932b012b08eed21",
+            "sha256": "dfef147941f23acabeed2744c08284a268173b23ef41fc7cfee5d8b6b783a416",
+            "sha512": "fe4a4187efa41119b4ea1535a4485f397cb138af18f9b16604aeb01d4f590ea7ab78a084321edaf4286a2dea23196cfc20a28809343c4f91d3d6a867763e25b3"
           }
         }
       }
@@ -1566,6 +3156,36 @@
             "sha256": "53a1e8ef109acd828ec909f3e6203f69d917f1a5b8bff27e93e66d0bddc5637e",
             "sha512": "1b9a09850533bcd9ce6e17e88fd77f052fe5fbca6aca5ac0c321e1d79188aab4872c63af9a754e84888c68c9ac9d2bc868880354b632a6abc059d2b6180fb8dc"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.0/nsis-3.0-setup.exe",
+          "filename": "nsis-3.0-setup.exe",
+          "size": 1733278,
+          "hashes": {
+            "sha1": "b14f0ae4ba9bb585212809d80c46bb75bf4aa4ad",
+            "sha256": "f7395cfc1b54444d17b507b8f62e6ae6c7807abd2a6d3ce779eeed13087bcec6",
+            "sha512": "b4bb2dd9c05f962d86c6f0cbf028e2e1bcfd2dfcffac5e0bf64f534d089b9b374548ad8a2c01b1c60f24c8fa7bf57368773970543513dea7d4c43cefc8175cdd"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.0/nsis-3.0-log.zip",
+          "filename": "nsis-3.0-log.zip",
+          "size": 487875,
+          "hashes": {
+            "sha1": "d8c374ab9283837e033d203d7aef4de90301f373",
+            "sha256": "f85224550ad6c9e063f5274503452855498debf0a00c67ee33367cf2c4b90592",
+            "sha512": "d387baf86bf52d00cafbd707836ce064760c65514539b29fc24f483076a298557fd5c3eae5b76e7e96fca5892e8e70bf78f3b5fa9187f0a3ee05f00d95140b58"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.0/nsis-3.0-strlen_8192.zip",
+          "filename": "nsis-3.0-strlen_8192.zip",
+          "size": 463385,
+          "hashes": {
+            "sha1": "d9d0c7b534244994d4edfdae12a0e76a0aab2bd0",
+            "sha256": "bd53dd8dffa38496c897773bb8facbb6a2d0466942891992b6dfcf4fc32fc085",
+            "sha512": "952b7bb03f77119c23424835c6370f7bd47f8fc7019403abd041b5504ce0d9036c33e2673e93fbf6b73c657e55e14ed16326301cdd3b0343ff196d0c97591055"
+          }
         }
       }
     },
@@ -1594,6 +3214,36 @@
             "sha1": "2d5505eaa209659a529fe30ad30b6302f80086c4",
             "sha256": "604c011593be484e65b2141c50a018f1b28ab28c994268e4ecd377773f3ffba1",
             "sha512": "559703cc25f78697be1784a38d1d9a19c97d27a200dc9257d1483c028c6be9242cbcd10391ba618f88561c2ba57fdbd8b3607bea47ed8c3ad7509a6ae4075138"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.01/nsis-3.01-setup.exe",
+          "filename": "nsis-3.01-setup.exe",
+          "size": 1702473,
+          "hashes": {
+            "sha1": "f47f59956cdf1de42a5476649a4973bc11956987",
+            "sha256": "eb487074ce7f5b320e1b049347ae043ec9d0aa3a0d0f9febb2eb5c2e741471ee",
+            "sha512": "03edd9831b928591a2133c6445e43378c5c77985224106197dadaed7c68e484838367434f5fe949c5971dcb6667a40acdb9b1e114f41b476dfebc080da5115a6"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.01/nsis-3.01-log.zip",
+          "filename": "nsis-3.01-log.zip",
+          "size": 489568,
+          "hashes": {
+            "sha1": "30a421f5e6900c5c38c8438c1e68f72a6bd62ea5",
+            "sha256": "0c79475650e4ef360009e39cfb0d93a30b38509e113bc6c6b25f2c1c871e2d6f",
+            "sha512": "a0118ede9e404431e60dde06d518bbe7b4c3c1e06da9dd844304af66147a43827da051a3187d5ab93e5133fc5ff08714f92aa9d43da459ffcc2715009d991b32"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.01/nsis-3.01-strlen_8192.zip",
+          "filename": "nsis-3.01-strlen_8192.zip",
+          "size": 465044,
+          "hashes": {
+            "sha1": "ae7108ee81961357b09387c7a3c5e79cc70d0043",
+            "sha256": "1b37d5f1218dc11326cccd0e17edbdc51c0b94aea5ac22538bda7c26edd05849",
+            "sha512": "287a3ed830089f62a2aa2bb9c5e50570df396b36cce290092a1b0ece411e13922e61590b36870a5f8042bf4fd554c9fce61bfcee41128e7479c31d3b7afc5516"
           }
         }
       }
@@ -1624,6 +3274,36 @@
             "sha256": "c44ad18462c56ada4b4303513997076b960f7a991993c5c43ae0edb4936dd83d",
             "sha512": "7351389914eb3042bb6f0fde0241e26853713ae95ff86e4ce0fda5fd531a851686adf9abe3004c1956ae8dadabe3b052a7e1ca16c294a6b542b443b3c665b5dd"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.02/nsis-3.02-setup.exe",
+          "filename": "nsis-3.02-setup.exe",
+          "size": 1710191,
+          "hashes": {
+            "sha1": "26c398d7bb096fef9387e004d216969eb1e67618",
+            "sha256": "929c2386b8e5368536a59cec681e2f966fe9955d212f35df5cd17140bc412c3c",
+            "sha512": "e861172b2c5ea0348e27f8c375308f6491e7e6d813d6bec77b52197a103b11dfdabcf7b2b32ed450d3dc3f95d9b6e556f1657678dcdd2bebbb39b8980eaa3fac"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.02/nsis-3.02-log.zip",
+          "filename": "nsis-3.02-log.zip",
+          "size": 499637,
+          "hashes": {
+            "sha1": "2048601f06f566d63682166ec52b70ccc0560745",
+            "sha256": "f04fbe441914aab4744f1444d4defbab5f41135a8ee67218ca159efa6d26023c",
+            "sha512": "9d42e380edb6c1da1e68ad3b2bbb7010ec6cff3128ea2a0c9907dc36ca1fc6f3477000366b4a0001239657b1d808e71fb0d7ed11b22190e958bf5f1487dc1bd9"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.02/nsis-3.02-strlen_8192.zip",
+          "filename": "nsis-3.02-strlen_8192.zip",
+          "size": 472948,
+          "hashes": {
+            "sha1": "493b270284e7f18d87d1d946b105843541b3aeb9",
+            "sha256": "b113ecef6d265ca694c6920679221013fa47524c8f5e47cc5e3ed88d6696ff99",
+            "sha512": "402ccc01b6b1036245ed1430d0cda09238621288f081c24ef72a51e690244f258cd79a762b17c279dc45f5e7b145c1f12ce0c2cf7b57d14e9a8efa3010f956eb"
+          }
         }
       }
     },
@@ -1652,6 +3332,36 @@
             "sha1": "90e2b36f0a74820a7185c500dddc5fed7d745879",
             "sha256": "5f6d135362c70f6305317b3af6d8398184ac1a22d3f23b9c4164543c13fb8d60",
             "sha512": "68fd4e347404ea3f4eca5cfb4915f720c0c242df19ccf55d2dae6c7b9c63698bf08ed63996081718530128de4fe983c6845901689d66dec9538d1f201e285d01"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.02.1/nsis-3.02.1-setup.exe",
+          "filename": "nsis-3.02.1-setup.exe",
+          "size": 1710831,
+          "hashes": {
+            "sha1": "42d061db6095965ea1c5b0efaff52b23e0564a34",
+            "sha256": "736c9062a02e297e335f82252e648a883171c98e0d5120439f538c81d429552e",
+            "sha512": "57e40921667b9dbc8d853c44c90f05844793c3f04b796711e559577ebc28cd99749ebe96e515ea16c3ef8ad388d04b67c013bfc64b3ac0522af22d64390b5772"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.02.1/nsis-3.02.1-log.zip",
+          "filename": "nsis-3.02.1-log.zip",
+          "size": 499679,
+          "hashes": {
+            "sha1": "3a7a123fcadea0b1fcb5225cafefcc04825a86a6",
+            "sha256": "0432b9c5c86dd904906783a887c143a6cc67eba68bd00bf7f2840165a5b8011e",
+            "sha512": "9b2cdcad7d4410a13f99167742973feb72b5f4b332d025591b4d78a4a885dc23babe5b1404d15cc2c695086908e51f6ad547639981f96ddcf2580ef80fe766b0"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.02.1/nsis-3.02.1-strlen_8192.zip",
+          "filename": "nsis-3.02.1-strlen_8192.zip",
+          "size": 472941,
+          "hashes": {
+            "sha1": "914c1a7fd9cbbb8406e32e68941890145f80163c",
+            "sha256": "f42b998fcc0e75236971734232c8a1edabdfd78611855650938862b387f64fd5",
+            "sha512": "dfe7bcdcfb3d834c843d0d1a1ce9339eeadcdf4d3a57ffae3d6a9cb25f8955abe31cfdcd8ead9e0a02fa10c425202f7b78911e4f0c89230c9c74554f583c3ed7"
           }
         }
       }
@@ -1682,6 +3392,36 @@
             "sha256": "abae7f4488bc6de7a4dd760d5f0e7cd3aad7747d4d7cd85786697c8991695eaa",
             "sha512": "0eecb4505da1ed44118669eb2e12069ade7f32e2fe6c70831aefbd061a3ba57ed3ca5aa4efb571a2581ccde0f5c85c04b34dc0e817b7bdba641d8242c09d7c3b"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.03/nsis-3.03-setup.exe",
+          "filename": "nsis-3.03-setup.exe",
+          "size": 1723516,
+          "hashes": {
+            "sha1": "14c8f24fa16058885da83a63d958e74cd62dfb6e",
+            "sha256": "bd3b15ab62ec6b0c7a00f46022d441af03277be893326f6fea8e212dc2d77743",
+            "sha512": "6ae25fedf77ba6262bb57caa695e23f91c81ac6e9939a22090792d34fa81ccd5ea9b9897ff34eda6582e9716491b625e8d842c92cdab635778559fa03e54b5a9"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.03/nsis-3.03-log.zip",
+          "filename": "nsis-3.03-log.zip",
+          "size": 500897,
+          "hashes": {
+            "sha1": "4ebf7f783edc243f12ab583ba79dfad9a9d968e0",
+            "sha256": "4cf00d2fcd4ebc9423fdb24dd79c0b8b3e4896b00a672753052878a8d5ac4730",
+            "sha512": "c5b2d04aec461b2702d16aabf85c813eb7e09466abc6635439f68d17a23b95c09603e27bc1789fc1f2ef0026ea00e3273ef310a9d66afdd2cb6a1ece4aa0062d"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.03/nsis-3.03-strlen_8192.zip",
+          "filename": "nsis-3.03-strlen_8192.zip",
+          "size": 474271,
+          "hashes": {
+            "sha1": "c97607301c335a2b3061d591735c3f17b4bda28d",
+            "sha256": "023d637df9cd146f2d207fbbc627a5f63e5f71fea012523797c5af6bf342704b",
+            "sha512": "08c702e2bcbfef70bb5afdf4f06bedaf1b6a0fa4998a461988d3836ca4f0d386468450ded72a217798d930f116df7d41dca653d0375003d4808159021e90acdc"
+          }
         }
       }
     },
@@ -1710,6 +3450,36 @@
             "sha1": "f5e9a27f04de42881eb59d0fa6002bd17fefda6e",
             "sha256": "609536046c50f35cfd909dd7df2ab38f2e835d0da3c1048aa0d48c59c5a4f4f5",
             "sha512": "1fa0e4ed99716e36a1feb6efb2261d0bd876077aeae0c7735bd0ac97eaac4413bf49016f1efa4e929e12ffe896007a2f2905704c50abc3a7a4d2bc514ea59e2e"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.04/nsis-3.04-setup.exe",
+          "filename": "nsis-3.04-setup.exe",
+          "size": 1515383,
+          "hashes": {
+            "sha1": "a644c9161df93d2e0d4430f18f2f5e50ffbd256a",
+            "sha256": "4e1db5a7400e348b1b46a4a11b6d9557fd84368e4ad3d4bc4c1be636c89638aa",
+            "sha512": "55142f5eeada65f18f6de950ead5342d78e1a4a01b7620d02dae2fbd3f0d963db482f5a63939131e81a78b458c5306f600578ab96891b0661cb0b74be1f7636d"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.04/nsis-3.04-log.zip",
+          "filename": "nsis-3.04-log.zip",
+          "size": 502930,
+          "hashes": {
+            "sha1": "5cfaa90df2843ae539d8e984083ac0311f9e9fab",
+            "sha256": "e33bd03a3deb056bc217da6c929a6ad1b41ca07de6ac34574f14fbcb64d87039",
+            "sha512": "f166990582ca7efa19978a068b1e20343a341eddda142c310c6ead319dd0015e7c610e29e0366940e5864936cab359d131e4190485df7882e0413f7b48084c5c"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.04/nsis-3.04-strlen_8192.zip",
+          "filename": "nsis-3.04-strlen_8192.zip",
+          "size": 476271,
+          "hashes": {
+            "sha1": "b98be306fa83a7c109d1ddab5ae5357a71614a15",
+            "sha256": "aa1d5b0505ea9cad1ffe9710870b05e1f5e08a1e6f98042ef70325c9d9a50999",
+            "sha512": "c8ebf0ca54b67f3fd92d1c099be65b6ecebf5dc1271d9ae6fb37e0b56355e847690da87c719b06596d4e4eb34ad9e84e4ac4d19fc01ae94f4b42a50bc4c6ae17"
           }
         }
       }
@@ -1740,6 +3510,36 @@
             "sha256": "b6e1b309ab907086c6797618ab2879cb95387ec144dab36656b0b5fb77e97ce9",
             "sha512": "e6e100dde78b71f6a797ceb5b56be02ec578ec77a070337e7e9befd6a2cb076376ac66054a38580b262f5e3b7ffe3bdb6ef8311899cf3952bdb814502ab4bd47"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.05/nsis-3.05-setup.exe",
+          "filename": "nsis-3.05-setup.exe",
+          "size": 1526461,
+          "hashes": {
+            "sha1": "efc378e5a9242cfae47c072d96a8882ef33718d5",
+            "sha256": "1a3cc9401667547b9b9327a177b13485f7c59c2303d4b6183e7bc9e6c8d6bfdb",
+            "sha512": "97767020f7ca04afde8c2ca5fc0767645e307392fa91a6407daa548085f39aea5c4ed4c6f87f2cea96d80d3d51f9cd71c5a9a6bb090295da8de5fa4676c8ba13"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.05/nsis-3.05-log.zip",
+          "filename": "nsis-3.05-log.zip",
+          "size": 507924,
+          "hashes": {
+            "sha1": "1f7b1de0085527706580f7044068cb9e82125d05",
+            "sha256": "c7f726466f8284264c7f848e6d1b53ecbe6d90dd5a4451e86e76c1130604e338",
+            "sha512": "e8ea0de9e1b35e747cdb42c6055a66c2fbebda4eabd7a212645b6595310ae47e0d4f5bb6decae45aca14d1ffc75f854331ec9cb9acf1495c4c3da9fd222d2973"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.05/nsis-3.05-strlen_8192.zip",
+          "filename": "nsis-3.05-strlen_8192.zip",
+          "size": 481271,
+          "hashes": {
+            "sha1": "4f694c890f68f005d9a67c60e0e9c8ca460c64a9",
+            "sha256": "49918593c2263ddcae10d66cd4643299ea3909d7fef39146bbbb1a9063eab7af",
+            "sha512": "31a63e4ec6b260086bc7a8801b61db9ada630a89fb163f382d5c288c233558144adf2f291063a6e5a0d4a0fba43be99c71d74ddd3f234f0936802c838e00e06a"
+          }
         }
       }
     },
@@ -1768,6 +3568,36 @@
             "sha1": "1ce2e24f6a2602fcea178ac7605450025e5a1add",
             "sha256": "be2711fde3373c05d10e619d586139573c45fe1349d1330564ef799bbd2235cc",
             "sha512": "6041babd5c5322e3bf644c2bafa3ff36b7d01264220210d3a305ed66ce59a3f4bf37127b92ad908cdf9a29b29ee7f13fc329bc5901d9d99e3c2a9f6d8da32cab"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.06/nsis-3.06-setup.exe",
+          "filename": "nsis-3.06-setup.exe",
+          "size": 1536237,
+          "hashes": {
+            "sha1": "c2eb54cf48489930da99821c4c043492743608e9",
+            "sha256": "d3141aa7eaa365054ac7539373fbe82e6b728f07b21269d1f4dcb3b77fcce669",
+            "sha512": "c9406f499aa1ada554439fafd3bf1eab2cf5918797604c4fac170a6c27c6ad25a4a8ca2497811eba5dca6cfd0cf707d2f97824fd1ad33fa4f8451788a9c24995"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.06/nsis-3.06-log.zip",
+          "filename": "nsis-3.06-log.zip",
+          "size": 513242,
+          "hashes": {
+            "sha1": "a117b0bd493cbeda42621a8197cc5f16c74ea774",
+            "sha256": "906475b8bd4ff71f6762463482b31a286e64ea52c140e088bd0504f4762ba35d",
+            "sha512": "0e8bf566d97d6d561d783466d9cea40aee945dc5e506d513849b4c19ed2030f135a680bb3ab179f4e7e8b44b04e6d860a2f3b7e0ac357bdc9d8f2e7d3465ecc5"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.06/nsis-3.06-strlen_8192.zip",
+          "filename": "nsis-3.06-strlen_8192.zip",
+          "size": 486510,
+          "hashes": {
+            "sha1": "70cbaa6ff35504b66eeeae34a10b229cf0b8cdb6",
+            "sha256": "97101390388979f13de76ddb85ccccf40caea5d2fe10f7567e66010c9507c30f",
+            "sha512": "2b421c5f5ec6f9ada80c841187cf2f6915dae2e63b0e19a3cd7f2bd54b83618c6384dc01757aac6f381afbcba20de513cf08bba197819eedb1e0764999859d78"
           }
         }
       }
@@ -1798,6 +3628,36 @@
             "sha256": "9b5d68bf1874a7b393432410c7e8c376f174d2602179883845d2508152153ff0",
             "sha512": "d0bdf33d1ff422d1c6723aae5853a1c9da4e69fbc56dc8242238fee54c6ecd9a6e07050a4026085694cfe422f75179bd3c3634014e054f2285b97763ca49f39d"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.06.1/nsis-3.06.1-setup.exe",
+          "filename": "nsis-3.06.1-setup.exe",
+          "size": 1538352,
+          "hashes": {
+            "sha1": "d17e10496aaa60ab9d079cc087f954bbd9bfc489",
+            "sha256": "f60488a676308079bfdf6845dc7114cfd4bbff47b66be4db827b89bb8d7fdc52",
+            "sha512": "f966119846c72c6c250daa88b4b805622b118768b01a4ed9447cf0ab321c561cd548bd8d18f1dbfcbc3f6bbf51d64e6ba7407a606433bc00538173c4d3d8224c"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.06.1/nsis-3.06.1-log.zip",
+          "filename": "nsis-3.06.1-log.zip",
+          "size": 513259,
+          "hashes": {
+            "sha1": "c883c2b70dd3a7863cc1946814c055601532e76f",
+            "sha256": "cb792e8c39dfc7521e083a54187594ee85f7d94df06569fe7b79da05a523eeb2",
+            "sha512": "c9f8bd411a142cad2897dcab4230fad600d42559a8780673ce0e7755037fc79c482515dfe2799bc1f8196b141bce28a97c4aef00c65f0a4bcce83f9594db6c19"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.06.1/nsis-3.06.1-strlen_8192.zip",
+          "filename": "nsis-3.06.1-strlen_8192.zip",
+          "size": 486552,
+          "hashes": {
+            "sha1": "126fc15539818c3a70529c7d5a718b2ee9629c0a",
+            "sha256": "e0e36d7a4f3b80bb0cc73d33de473408853f259d7d77843085bb2f71b0254b34",
+            "sha512": "350aaf5345d6d42adb5556907845b33d1d4e72a764552fd4c5f69a27ec0ac549ae3ceeae09f2824d6f0a281c523cc473c2e566225655e44c4f804b6d7814cc17"
+          }
         }
       }
     },
@@ -1826,6 +3686,36 @@
             "sha1": "a1f7d4de499e74413c0c9d186406a00e462093e7",
             "sha256": "4dfad3388589985b4cd91d20e18e1458aa31e7d139b5b8adf25c3a9c1015efba",
             "sha512": "6ec7c8132eb6b3e0b5e1d009f00072cae538a6b874d5ba4a74b63f03098c54cf19cb1192262737048758743436088f6a3a01f44120233d564214f31a62286123"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.07/nsis-3.07-setup.exe",
+          "filename": "nsis-3.07-setup.exe",
+          "size": 1545760,
+          "hashes": {
+            "sha1": "106bc1c8b6b959c00edbef52e00b3181dd2fc898",
+            "sha256": "82dbb5c52755e46477039bc9c4b13831b03fdcfd6f54a58b59b91802145383cf",
+            "sha512": "32287dcb9b8d6e4cfca2f2ede8e90cd00de93050710f27494bf2c011e9a1999024b5fd8fd96cd09d1df16418dc4a06c8edb1cd2f81d5622c19bb872a20224da1"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.07/nsis-3.07-log.zip",
+          "filename": "nsis-3.07-log.zip",
+          "size": 513590,
+          "hashes": {
+            "sha1": "467524327de88e9cbbc375eb748628ae3cd18275",
+            "sha256": "488c990a146cdcf88915836fb72272b5e401093f0fcdff08126be0f15555ce62",
+            "sha512": "8f1bf07c30072d465de9b1bc46e75bd8d9312197e7188351fb6e241670d86f431c9de63d1c60e332d8d2bbe53b732e68faff02459e7b58efd15221e99cc945ec"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.07/nsis-3.07-strlen_8192.zip",
+          "filename": "nsis-3.07-strlen_8192.zip",
+          "size": 486890,
+          "hashes": {
+            "sha1": "03025452074535703d380eee718c879c16d791f7",
+            "sha256": "3201f5022811d5f0431e05bd2564314928648fd4826ed7abe53becb646204e10",
+            "sha512": "112917f1e7fecaa0bbed156bfd8160a2e918d72bb02d3e01414c87d1849d18386760fd87447eb77113ec0a65560d358910d97eac88b2ec98d64486779425c46e"
           }
         }
       }
@@ -1856,6 +3746,36 @@
             "sha256": "a85270ad5386182abecb2470e3d7e9bec9fe4efd95210b13551cb386830d1e87",
             "sha512": "bc3404ec97dbfe826e8a63131d81da23cd2da61ba2d02b3e829e4e8340d416b2ec438f1ddf6df7b81072364f2973b4d895c8e5e8b6cd3d71b276cd650fae8eee"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.08/nsis-3.08-setup.exe",
+          "filename": "nsis-3.08-setup.exe",
+          "size": 1554195,
+          "hashes": {
+            "sha1": "c7cfce464cbf7f0532880e0913393e143b8d4ae0",
+            "sha256": "bbc76be36ecb2fc00d493c91befdaf71654226ad8a4fc4dc338458916bf224d0",
+            "sha512": "6745b0b3967b265d672805c88b9908ab4be45280dc3d561ec57140cb4e801919514beb984475e9b62454df413b05bb091c9084206732041b5ae7f9e86771aefb"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.08/nsis-3.08-log.zip",
+          "filename": "nsis-3.08-log.zip",
+          "size": 519775,
+          "hashes": {
+            "sha1": "4fcb221a4dc4719580f201f6399b2035073aeaaa",
+            "sha256": "57c190cf636efe8904fb00a81f3d6dac310e361500e1067925283c24fa1ac5ad",
+            "sha512": "87fd84999d3e2c3dce4193687897bc7cac9ddd216566fdfd604df00cd3c840a480390fb0f70c78a3f69739e5c4564521682dae040821d41f1e2e884341dd9f95"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.08/nsis-3.08-strlen_8192.zip",
+          "filename": "nsis-3.08-strlen_8192.zip",
+          "size": 493091,
+          "hashes": {
+            "sha1": "c87f8ff80c74fb2e4bf7f6194bec169b153c9b2f",
+            "sha256": "ad493fc2771be8e71c7438125e95abe62dc2af23909edf766774ecb86676be25",
+            "sha512": "7634d6b76fb1bc2d373537ea38d1b547d4b8fde4b7d933b832beeb1c5580afc31c1bff5f97747b4260b7f70c3961b949c3406e7343f3fa8689dcf6c67fdb6e2d"
+          }
         }
       }
     },
@@ -1884,6 +3804,36 @@
             "sha1": "0d5605d3eb5d68cf8a56f0d694166ae177fced7f",
             "sha256": "0cd846c6e9c59068020a87bfca556d4c630f2c5d554c1098024425242ddc56e2",
             "sha512": "1073b2cab49c3417c95fcc61be589b64c4f31eadf55835092e71a96cbc26df47416826da5875f9693d7db8d63818030ddcc58f123b582b6eea98dd082d8566b7"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.09/nsis-3.09-setup.exe",
+          "filename": "nsis-3.09-setup.exe",
+          "size": 1560473,
+          "hashes": {
+            "sha1": "0322ebc9ddef97ca66762319df79032b63fbf1f2",
+            "sha256": "b06aafcc8f06c504fa15f2994a85086e7cdae4b786ce52ce9d812dc1efeac2f9",
+            "sha512": "f2d8c264658cfb30c3fea87202a3ca7dc11946737279a170ff0a55334ff072c189a799d5eed3c06ea048f5c7a0660e908e521c524452050cee49bc62575eb37f"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.09/nsis-3.09-log.zip",
+          "filename": "nsis-3.09-log.zip",
+          "size": 521666,
+          "hashes": {
+            "sha1": "7b61e72912248d06bbe511997fc734f6839ff4f8",
+            "sha256": "45326ff811894f1a985bbb5a38fd2dde6fac06b6bee73d5918679d0685e99297",
+            "sha512": "9b38c45edc7afbf1144dc726d4c99d658eb5834cd7591a4fd546f823b669b69c30f3ddf589fbfca2960c7501e24a9ed01ceb86f98747720637019c6e7b87f725"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.09/nsis-3.09-strlen_8192.zip",
+          "filename": "nsis-3.09-strlen_8192.zip",
+          "size": 494901,
+          "hashes": {
+            "sha1": "114fe5093903644c9fa6302790ae1e580f64e59c",
+            "sha256": "9e3b8e77c97a46747201f95f89eba26714dd9c6dc06830c3934b3f5fbdb1beca",
+            "sha512": "f7dc373d4c14ce119bdb894aa98ecba39b502e1e18d4c92de7890b58eb1a5cc8a8cf4896dc120b64b0286951708dd1864506f99f12c6e694918ada750b08e9b8"
           }
         }
       }
@@ -1914,6 +3864,36 @@
             "sha256": "11b54a6307ab46fef505b2700aaf6f62847c25aa6eebaf2ae0aab2f17f0cb297",
             "sha512": "aadb5055e028b93515ad102a7e9e328e253331c6ece4adfa87821f37b5ac30f816c15d23dd21a941330d52ef145c311404dfc1b039277c17786cb2cae1ba2327"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.10/nsis-3.10-setup.exe",
+          "filename": "nsis-3.10-setup.exe",
+          "size": 1562345,
+          "hashes": {
+            "sha1": "2db42e95c5a4b90aac36320ce68078bce724e6a9",
+            "sha256": "4313d352e0dafd1f22b6517126a655cae3b444fa758d2845eddfbe72f24f7bdd",
+            "sha512": "623d36a3b0c8deb78671e3491e7826ac0846c524bc0a8f328bf9dc24ef624090b24fb4e5e5e1dee2085e8d88c9eef630fa755a49273ac40c1f7c121327420fb2"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.10/nsis-3.10-log.zip",
+          "filename": "nsis-3.10-log.zip",
+          "size": 522851,
+          "hashes": {
+            "sha1": "4ebda7650bf59b1a4b3dd62f0154f0378e9cc2ec",
+            "sha256": "8e283c2d8543b47270144e81f1458020c10e325a42f538066d802246352bb13e",
+            "sha512": "c0f32201fc85621103c32c6a6ea12e6129a4aff2e4218ecb41117988a6072ff49e0f3d9e17010a9d5a70fa1e71ac2e0b5d6cac1344754acfb7081dd69653be00"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.10/nsis-3.10-strlen_8192.zip",
+          "filename": "nsis-3.10-strlen_8192.zip",
+          "size": 496111,
+          "hashes": {
+            "sha1": "5f4013183b698351ed51fc69b9a2622fc56588df",
+            "sha256": "b475b49e7fb788524e768ad56bff951dc72a6b8ea94b3e70cf07b81a0f08a419",
+            "sha512": "b0a120cd3a768efba219f19d52e2f8f9db0da72a4e32ff07f1c01aad8a4a8a0c10f1ce4b0ed5eca871b663996c581ab287a50ab8fb691ba5d305a4e9ad85a708"
+          }
         }
       }
     },
@@ -1942,6 +3922,36 @@
             "sha1": "63ddba57fe46b1e0a4810ece2a7980f069c031b6",
             "sha256": "19e72062676ebdc67c11dc032ba80b979cdbffd3886c60b04bb442cdd401ff4b",
             "sha512": "f2b0cbc10e1d03ea58b03be8240fa328129f989d94da9a574c19b25a8e8ee9d01f2e3380f93c44979f0e27a8a210a42a2ea9cf4f21d78bb9c1b2070809671e77"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.11/nsis-3.11-setup.exe",
+          "filename": "nsis-3.11-setup.exe",
+          "size": 1564991,
+          "hashes": {
+            "sha1": "a64bbad73d4638d668ffdbd0887be7d6528d6a9d",
+            "sha256": "38d49f8fe09b1c332b01d0940e57b7258f4447733643273a01c59959ad9d3b0a",
+            "sha512": "8ebe3251f49da4995a40710d3d1e40fc0f293e4e103caf5dd7064699c98d62cdfbf28d3727d9c5ec85b00b605e64f0432eb4be67ad301df0362ed2509f6af9c6"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.11/nsis-3.11-log.zip",
+          "filename": "nsis-3.11-log.zip",
+          "size": 523730,
+          "hashes": {
+            "sha1": "4474bd9ff1bb97c57146c08d951af6ff6b6cdf44",
+            "sha256": "fe2e643a85c881bc46913394a737bf4fa653d9e42416940c718c603139f877c1",
+            "sha512": "ebd2099366fa79a3204768ffe85a70c136aad1031bfac54fa5354426b2135684b652c4e948f6708b0239e7803b1283fe57706bd480797783b7b85b1f0b9daa6b"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.11/nsis-3.11-strlen_8192.zip",
+          "filename": "nsis-3.11-strlen_8192.zip",
+          "size": 497054,
+          "hashes": {
+            "sha1": "3f225c942c19eeb7d70cd09f07139f38f6cd70c6",
+            "sha256": "b1025ccf412a8662fb9a61c661370a8cfdc0da675b0c541ad0c27c2b615833ec",
+            "sha512": "4ead3d46655d4c1e2023227e9f3bcabe75855bd660a5a21d6774d090321e061452269c34071e28e57c9947204194efcc1db5796dfedd61388d7682523d9d542b"
           }
         }
       }
@@ -1972,6 +3982,36 @@
             "sha256": "f3ed7a8e4aa2cf4e8cf47d3b563a02559e0cb4934db2662b2f9661b824e2b186",
             "sha512": "e32fe4539699aa06d1aa30f36af5042cf7b017c4c1c29bb1a18cc68a229e739eebe9c85124f1de974d087bbddaff7aad72d66c17d913258d1d362609f4a2859b"
           }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.12/nsis-3.12-setup.exe",
+          "filename": "nsis-3.12-setup.exe",
+          "size": 1566914,
+          "hashes": {
+            "sha1": "6381316aa3f8203688082c0b88fc5ff304c89b69",
+            "sha256": "3bc2b06253a7e4957111be152ac6a536e0c7478a706e19da814038db5d706495",
+            "sha512": "af903fc0e78beae711dda691689108ee58914bfd1da36dd19205493112f663f70b145dcd2676dbcb92190bbc14e8aa52189523b9227030828bc8f160438c1b81"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.12/nsis-3.12-log.zip",
+          "filename": "nsis-3.12-log.zip",
+          "size": 523850,
+          "hashes": {
+            "sha1": "6d5ec382574acc37c38b6f83ed57eceeddd7fc63",
+            "sha256": "2be7cfed1fec5c88104b0ace5adbe968973484d01f8274aa4eb0338f58a46412",
+            "sha512": "d725dc7d6a1e084f1cd1608d876968c493b9d5a5a51c921c131d64142ae25072ce69a515ae035a57cd6b32131e41f1927b7a16c9c0b1a63329cf5a2a54704c92"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.12/nsis-3.12-strlen_8192.zip",
+          "filename": "nsis-3.12-strlen_8192.zip",
+          "size": 497178,
+          "hashes": {
+            "sha1": "9bf04b5f733bfc704e4f48718958167515aa628b",
+            "sha256": "44ebb4bfd5b763e295855718dbcf374fc396d03870ea038a0844abcbe1ff0c3a",
+            "sha512": "b670914acdd6400e6fdd9093f7e0430197335377f66ee6f8e79022c549a50d109b575366895da1798b34ab569af18c56dbc40bef3797aa00095ce49de59b1e6a"
+          }
         }
       }
     },
@@ -2000,6 +4040,36 @@
             "sha1": "e0bd42648bea7bd933b32b9f1459cdb29ed41709",
             "sha256": "a8ffe024602d46b6d766f9e1ce30c324ad2a24daeacd3efc2642d436a0c157ac",
             "sha512": "700ed06f3c8539b2e94d9c231c38741591dfbb8b8e687e5198723e5a0b32c82325ca427fa2f33a45e3590c8ec0deef34e6b61bf8cd10e07a7b354376cb0d140b"
+          }
+        },
+        "installer": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.13/nsis-3.13-setup.exe",
+          "filename": "nsis-3.13-setup.exe",
+          "size": 1567985,
+          "hashes": {
+            "sha1": "d861f5128fa3ff4af432fa0f723d2852ad668f27",
+            "sha256": "db9a1038bbc0e53fef24f423fd609979bd578e942f1be1198db186d1c42652a3",
+            "sha512": "01f80ae3a654df62931e19f42c90eee2c082ab1444973a93ebf7994632fb461f92026e67fa51f99fe79c0ac2e6ff416965942e7b34bfd8eca5a725360a4177f8"
+          }
+        },
+        "logZip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.13/nsis-3.13-log.zip",
+          "filename": "nsis-3.13-log.zip",
+          "size": 523992,
+          "hashes": {
+            "sha1": "c5b643078f91279328467e81b985a9b37e9fcfcb",
+            "sha256": "5e36e184233991205328d734188a51f25811a8b0a0cf2cc3615a742cbefc0f72",
+            "sha512": "b52095f534f231de247499f090c605165f19d8852ab49f68de83a0d02dab370ca12862f4f9a635a56ee4e4a72f79d96e25ac2967613a441f444e98b2743acf81"
+          }
+        },
+        "strlen8192Zip": {
+          "url": "https://downloads.sourceforge.net/project/nsis/NSIS%203/3.13/nsis-3.13-strlen_8192.zip",
+          "filename": "nsis-3.13-strlen_8192.zip",
+          "size": 497275,
+          "hashes": {
+            "sha1": "72ea7548b8a1c0cbc9c64e869362d747e74b8db5",
+            "sha256": "8096bc89cb01b9e726cc09fefef86e977ce934005200468b649e39a1ce6c969f",
+            "sha512": "e484833f7e7cc53f38bdf1bd810388ad64de54ef9f7cba9e26722e3c562c98494f594a951c64da2c823f023d79048a4a5ac2c93cf1cb69676f78f7e70727e255"
           }
         }
       }

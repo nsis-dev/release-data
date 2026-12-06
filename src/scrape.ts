@@ -9,8 +9,15 @@ import { discover } from './discover.ts';
 import { fetchBuffer, fetchHead, toIsoDate } from './fetch.ts';
 import { computeHashes } from './hash.ts';
 import { mergeDataset } from './merge.ts';
-import { srcTarballUrl, zipUrl } from './sourceforge.ts';
-import type { Channel, Dataset, Seed, VersionEntry } from './types.ts';
+import { ARTIFACT_FILES, fileUrl } from './sourceforge.ts';
+import type {
+  Artifact,
+  Channel,
+  Dataset,
+  Seed,
+  VersionArtifacts,
+  VersionEntry,
+} from './types.ts';
 import { assertDataset } from './validate.ts';
 import { majorOf, preReleaseSuffix } from './version.ts';
 
@@ -50,45 +57,76 @@ async function loadSeed(): Promise<Seed> {
   return JSON.parse(raw) as Seed;
 }
 
+const OPTIONAL_ARTIFACTS = [
+  'sourceTarball',
+  'installer',
+  'logZip',
+  'strlen8192Zip',
+] as const;
+
+async function fetchArtifact(
+  entry: Pick<VersionEntry, 'version' | 'major' | 'channel'>,
+  key: keyof VersionArtifacts,
+): Promise<{ artifact: Artifact; lastModified: Date | null } | null> {
+  for (const filename of ARTIFACT_FILES[key](entry.version)) {
+    const url = fileUrl(entry.version, entry.major, entry.channel, filename);
+    const res = await fetchBuffer(url);
+    if (res) {
+      return {
+        artifact: {
+          url,
+          filename,
+          size: res.body.length,
+          hashes: computeHashes(res.body),
+        },
+        lastModified: res.lastModified,
+      };
+    }
+  }
+  return null;
+}
+
 async function processCandidate(
   candidate: Candidate,
 ): Promise<VersionEntry | null> {
   const { version, channel } = candidate;
   const major = majorOf(version);
-  const zipUrlStr = zipUrl(version, major, channel);
-  const tarUrlStr = srcTarballUrl(version, major, channel);
 
   console.log(`fetch ${version} (${channel})`);
-  const zipRes = await fetchBuffer(zipUrlStr);
-  if (!zipRes) {
-    console.warn(`skip ${version}: zip not found at ${zipUrlStr}`);
+  const zip = await fetchArtifact({ version, major, channel }, 'zip');
+  if (!zip) {
+    console.warn(`skip ${version}: zip not found`);
     return null;
   }
-  const tarRes = await fetchBuffer(tarUrlStr);
 
   return {
     version,
     major,
     channel,
     preRelease: preReleaseSuffix(version),
-    releasedAt: zipRes.lastModified ? toIsoDate(zipRes.lastModified) : null,
-    artifacts: {
-      zip: {
-        url: zipUrlStr,
-        filename: `nsis-${version}.zip`,
-        size: zipRes.body.length,
-        hashes: computeHashes(zipRes.body),
-      },
-      sourceTarball: tarRes
-        ? {
-          url: tarUrlStr,
-          filename: `nsis-${version}-src.tar.bz2`,
-          size: tarRes.body.length,
-          hashes: computeHashes(tarRes.body),
-        }
-        : null,
-    },
+    releasedAt: zip.lastModified ? toIsoDate(zip.lastModified) : null,
+    // the remaining artifacts are filled in by backfillArtifacts
+    artifacts: { zip: zip.artifact } as VersionArtifacts,
   };
+}
+
+async function backfillArtifacts(
+  dataset: Dataset,
+  concurrency: number,
+): Promise<number> {
+  const targets = Object.values(dataset.versions).filter((e) =>
+    OPTIONAL_ARTIFACTS.some((key) => !(key in e.artifacts))
+  );
+  if (targets.length === 0) return 0;
+
+  console.log(`backfill artifacts: ${targets.length} version(s)`);
+  await pMap(targets, concurrency, async (entry) => {
+    for (const key of OPTIONAL_ARTIFACTS) {
+      if (key in entry.artifacts) continue;
+      entry.artifacts[key] = (await fetchArtifact(entry, key))?.artifact ?? null;
+    }
+  });
+  return targets.length;
 }
 
 async function backfillReleasedAt(
@@ -181,7 +219,12 @@ async function main(): Promise<void> {
     console.log(`backfilled releasedAt for ${filled} version(s)`);
   }
 
-  if (newEntries.length === 0 && filled === 0) {
+  const artifactsFilled = await backfillArtifacts(merged, args.concurrency);
+  if (artifactsFilled > 0) {
+    merged.generatedAt = new Date().toISOString();
+  }
+
+  if (newEntries.length === 0 && filled === 0 && artifactsFilled === 0) {
     console.log('dataset is up to date');
     return;
   }
@@ -190,7 +233,7 @@ async function main(): Promise<void> {
   await mkdir(path.dirname(DATA_PATH), { recursive: true });
   await writeFile(DATA_PATH, JSON.stringify(merged, null, 2) + '\n', 'utf-8');
   console.log(
-    `wrote dataset: ${newEntries.length} new entries, ${filled} dates backfilled`,
+    `wrote dataset: ${newEntries.length} new entries, ${filled} dates backfilled, ${artifactsFilled} versions' artifacts backfilled`,
   );
 }
 
